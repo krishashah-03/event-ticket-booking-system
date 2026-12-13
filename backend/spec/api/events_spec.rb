@@ -43,6 +43,47 @@ RSpec.describe 'Events API (admin actions)', type: :request do
     end
   end
 
+  describe 'duplicate event codes' do
+    let!(:existing_event) { Event.create!(event_attributes) }
+
+    it 'returns a clear 422 when creating an event with a code that already exists' do
+      expect {
+        post '/api/events',
+             params: event_attributes.merge(name: 'Another Conference'),
+             headers: auth_headers_for(admin),
+             as: :json
+      }.not_to change(Event, :count)
+
+      expect(response).to have_http_status(:unprocessable_content)
+      expect(json_body['errors']).to include('Event code has already been taken')
+    end
+
+    it 'returns a clear 422 when updating an event to a code that already exists' do
+      other_event = Event.create!(event_attributes.merge(event_code: 'EVT999', name: 'Other Conference'))
+
+      put "/api/events/#{other_event.id}",
+          params: { event_code: 'EVT101' },
+          headers: auth_headers_for(admin),
+          as: :json
+
+      expect(response).to have_http_status(:unprocessable_content)
+      expect(json_body['errors']).to include('Event code has already been taken')
+      expect(other_event.reload.event_code).to eq('EVT999')
+    end
+
+    it 'returns the same 422 when the database rejects a concurrent duplicate' do
+      allow_any_instance_of(Event).to receive(:save).and_raise(ActiveRecord::RecordNotUnique)
+
+      post '/api/events',
+           params: event_attributes.merge(event_code: 'EVT555'),
+           headers: auth_headers_for(admin),
+           as: :json
+
+      expect(response).to have_http_status(:unprocessable_content)
+      expect(json_body['errors']).to include('Event code has already been taken')
+    end
+  end
+
   describe 'PATCH /api/events/:id' do
     let!(:event) { Event.create!(event_attributes) }
 
@@ -103,11 +144,11 @@ RSpec.describe 'Events API (admin actions)', type: :request do
     end
   end
 
-  describe 'PATCH /api/events/:id/add_seats' do
+  describe 'POST /api/events/:id/add-seats' do
     let!(:event) { Event.create!(event_attributes) }
 
     it 'allows an admin to add seats to an event' do
-      patch "/api/events/#{event.id}/add_seats",
+      post "/api/events/#{event.id}/add-seats",
             params: { seats: 20 },
             headers: auth_headers_for(admin),
             as: :json
@@ -118,13 +159,73 @@ RSpec.describe 'Events API (admin actions)', type: :request do
     end
 
     it 'forbids a regular user from adding seats to an event' do
-      patch "/api/events/#{event.id}/add_seats",
+      post "/api/events/#{event.id}/add-seats",
             params: { seats: 20 },
             headers: auth_headers_for(regular_user),
             as: :json
 
       expect(response).to have_http_status(:forbidden)
       expect(event.reload.available_seats).to eq(50)
+    end
+  end
+
+  describe 'POST /api/events/:id/add-seats (invalid values)' do
+    let!(:event) { Event.create!(event_attributes) }
+
+    ['abc', 2.5, '2.5', 0, -5].each do |invalid|
+      it "rejects seats=#{invalid.inspect} without changing available seats" do
+        post "/api/events/#{event.id}/add-seats",
+             params: { seats: invalid },
+             headers: auth_headers_for(admin),
+             as: :json
+
+        expect(response).to have_http_status(:unprocessable_content)
+        expect(json_body['errors']).to be_present
+        expect(event.reload.available_seats).to eq(50)
+      end
+    end
+  end
+
+  describe 'GET /api/events/search' do
+    let!(:rock_show) do
+      Event.create!(event_attributes.merge(event_code: 'EVT301', name: 'Rock Show', category: 'Music', venue: 'Arena',
+                                           ticket_price: 80, event_date_time: Time.zone.parse('2027-03-10 20:00')))
+    end
+    let!(:jazz_night) do
+      Event.create!(event_attributes.merge(event_code: 'EVT302', name: 'Jazz Night', category: 'Music', venue: 'Club',
+                                           ticket_price: 30, event_date_time: Time.zone.parse('2027-04-10 20:00')))
+    end
+    let!(:tech_talk) do
+      Event.create!(event_attributes.merge(event_code: 'EVT303', name: 'Tech Talk', category: 'Conference', venue: 'Arena',
+                                           ticket_price: 10, event_date_time: Time.zone.parse('2027-05-10 09:00')))
+    end
+
+    def search(params)
+      get '/api/events/search', params: params, headers: auth_headers_for(regular_user)
+      json_body.map { |event| event['event_code'] }
+    end
+
+    it 'searches by venue and by category' do
+      expect(search(venue: 'arena')).to contain_exactly('EVT301', 'EVT303')
+      expect(search(category: 'music')).to contain_exactly('EVT301', 'EVT302')
+    end
+
+    it 'searches by date range and by price range' do
+      expect(search(start_date: '2027-04-01', end_date: '2027-04-30')).to contain_exactly('EVT302')
+      expect(search(min_price: 20, max_price: 90)).to contain_exactly('EVT301', 'EVT302')
+    end
+
+    it 'combines multiple filters' do
+      expect(search(category: 'Music', venue: 'Arena', max_price: 100)).to contain_exactly('EVT301')
+      expect(search(category: 'Music', max_price: 50, start_date: '2027-03-01')).to contain_exactly('EVT302')
+    end
+
+    it 'rejects an invalid date and an unauthenticated request' do
+      get '/api/events/search', params: { start_date: 'not-a-date' }, headers: auth_headers_for(regular_user)
+      expect(response).to have_http_status(:unprocessable_content)
+
+      get '/api/events/search'
+      expect(response).to have_http_status(:unauthorized)
     end
   end
 

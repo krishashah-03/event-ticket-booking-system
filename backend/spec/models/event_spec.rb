@@ -73,4 +73,23 @@ RSpec.describe Event, type: :model do
       end
     end
   end
+
+  describe 'database constraints' do
+    it 'enforces a unique event_code even when validations are skipped' do
+      attributes = {
+        event_code: 'EVT101',
+        name: 'Tech Conference',
+        category: 'Conference',
+        venue: 'City Hall',
+        event_date_time: Time.zone.parse('2027-01-15 10:00'),
+        ticket_price: 100,
+        available_seats: 50
+      }
+      Event.create!(attributes)
+
+      expect {
+        Event.new(attributes.merge(name: 'Another Conference')).save!(validate: false)
+      }.to raise_error(ActiveRecord::RecordNotUnique)
+    end
+  end
 end

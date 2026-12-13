@@ -33,6 +33,16 @@ RSpec.describe 'Authentication API', type: :request do
       expect(json_body['errors']).to include(a_string_matching(/email.*already been taken/i))
       expect(json_body).not_to have_key('token')
     end
+
+    it 'does not let a user assign themselves the admin role' do
+      post '/api/auth/register',
+           params: { email_address: email, password: password, role: 'admin' },
+           as: :json
+
+      expect(response).to have_http_status(:created)
+      expect(User.find_by(email_address: email)).not_to be_admin
+      expect(User.find_by(email_address: email).role).to eq('user')
+    end
   end
 
   describe 'POST /api/auth/login' do
