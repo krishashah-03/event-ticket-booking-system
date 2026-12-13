@@ -1,0 +1,148 @@
+
+Authentication API
+  POST /api/auth/register
+    creates a user and returns an authentication token for valid details
+C:/Ruby34-x64/lib/ruby/gems/3.4.0/gems/rspec-rails-8.1.0/lib/rspec/rails/matchers/have_http_status.rb:219: warning: Status code :unprocessable_entity is deprecated and will be removed in a future version of Rack. Please use :unprocessable_content instead.
+    rejects an email that is already in use with an error response
+    does not let a user assign themselves the admin role
+  POST /api/auth/login
+    returns an authentication token for the correct email and password
+    rejects incorrect credentials and returns no token
+  user details in auth responses
+    returns the new user id, email and role with the token on register
+    returns the user id, email and role with the token on login
+  GET /api/auth/me
+    returns the logged-in user
+    rejects a request without a token
+    rejects a request with an invalid token
+  protected endpoint (GET /api/events)
+    accepts a request with a valid authentication token
+    rejects a request without a token
+    rejects a request with an invalid token
+
+Bookings API
+  POST /api/events/:id/book
+    lets a logged-in user book tickets for an upcoming event
+    rejects a booking for more tickets than the event has available
+    rejects tickets=0 without changing seats
+    rejects tickets=-2 without changing seats
+    rejects tickets=1.5 without changing seats
+    rejects tickets="abc" without changing seats
+    rejects tickets=nil without changing seats
+    rejects a booking for an event that has already started
+    requires authentication
+  GET /api/bookings/me
+    returns only the authenticated user's bookings
+  GET /api/bookings/me (details and ordering)
+    includes the event name, venue, date and ticket price
+    returns the newest bookings first
+    marks only confirmed bookings for events that have not started as cancellable
+    also includes the event details and cancellable flag when a booking is created
+  POST /api/bookings/:id/cancel
+    lets a user cancel their own booking before the event starts
+    does not let another user cancel the booking
+    rejects cancelling an already cancelled booking and restores seats only once
+    rejects cancelling once the event has started
+
+CORS
+  answers a preflight request from the frontend origin
+  adds the CORS header to real API responses for the frontend origin
+  does not allow other origins
+
+Events API (admin actions)
+  POST /api/events
+    allows an admin to create an event
+    forbids a regular user from creating an event
+  duplicate event codes
+    returns a clear 422 when creating an event with a code that already exists
+    returns a clear 422 when updating an event to a code that already exists
+    returns the same 422 when the database rejects a concurrent duplicate
+  PATCH /api/events/:id
+    allows an admin to update an event
+    forbids a regular user from updating an event
+  DELETE /api/events/:id
+    allows an admin to delete an event
+    forbids a regular user from deleting an event
+  DELETE /api/events/:id (event with bookings)
+    rejects deleting an event that has bookings with a clear 422 error
+  POST /api/events/:id/add-seats
+    allows an admin to add seats to an event
+    forbids a regular user from adding seats to an event
+  POST /api/events/:id/add-seats (invalid values)
+    rejects seats="abc" without changing available seats
+    rejects seats=2.5 without changing available seats
+    rejects seats="2.5" without changing available seats
+    rejects seats=0 without changing available seats
+    rejects seats=-5 without changing available seats
+  GET /api/events/search
+    searches by venue and by category
+    searches by date range and by price range
+    combines multiple filters
+    rejects an invalid date and an unauthenticated request
+  GET /api/events (viewing and searching)
+    lets an authenticated user view upcoming events only
+    lets an authenticated user search events by name
+    returns an empty list when no event name matches the search
+    rejects an unauthenticated request to view or search events
+
+Database configuration
+  gives the test environment its own database
+
+db/seeds.rb
+  creates an admin and a normal user who can log in
+  creates about eight upcoming bookable events across the four categories
+  creates one past event and one sold-out upcoming event
+  does not create duplicates when run twice
+
+Booking
+  quantity validation
+    is valid with a positive whole quantity
+    is invalid without a quantity
+    is invalid with a quantity of zero
+    is invalid with a negative quantity
+    is invalid with a non-integer quantity
+  total price
+    is calculated as the ticket price multiplied by the quantity
+    keeps the original total price when the event ticket price changes later
+  #cancellable?
+    is true for a confirmed booking on an event that has not started
+    is false for a cancelled booking
+    is false once the event has started
+
+Event
+  validations
+    is invalid without an event_code
+    is invalid when the event_code is already used by another event
+    is invalid without a name
+    is invalid without a category
+    with the remaining required attributes
+      is invalid without a venue
+      is invalid without an event date/time
+      is invalid with a negative ticket price
+      is invalid with negative available seats
+  database constraints
+    enforces a unique event_code even when validations are skipped
+
+User
+  validations
+    is invalid without an email_address
+    is invalid when the email_address is already used by another user
+    is invalid without a password
+
+Finished in 1.76 seconds (files took 5.63 seconds to load)
+86 examples, 0 failures
+
+
+
+Coverage report (Ruby stdlib Coverage, files under app/)
+  app/controllers/api/auth_controller.rb                   24/24  100.00%
+  app/controllers/api/bookings_controller.rb               34/35   97.14%
+  app/controllers/api/events_controller.rb                 51/51  100.00%
+  app/controllers/application_controller.rb                 2/2   100.00%
+  app/controllers/concerns/authenticatable.rb              15/15  100.00%
+  app/models/application_record.rb                          2/2   100.00%
+  app/models/booking.rb                                    12/12  100.00%
+  app/models/event.rb                                      17/17  100.00%
+  app/models/user.rb                                        7/7   100.00%
+  app/services/json_web_token.rb                           13/13  100.00%
+Line Coverage: 99.44% (177 / 178 lines)

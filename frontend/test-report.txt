@@ -1,0 +1,167 @@
+
+ RUN  v5.1.2 D:/Event Booking System/frontend
+
+ ✓ src/api/events.test.js > admin event calls > createEvent POSTs the payload to /api/events 10ms
+ ✓ src/api/events.test.js > admin event calls > updateEvent PUTs the payload to /api/events/:id 2ms
+ ✓ src/api/events.test.js > admin event calls > deleteEvent DELETEs /api/events/:id 1ms
+ ✓ src/api/events.test.js > admin event calls > addSeats POSTs { seats } to /api/events/:id/add-seats 2ms
+ ✓ src/api/client.test.js > api client > attaches the saved token as a Bearer token 8ms
+ ✓ src/api/client.test.js > api client > sends no Authorization header when there is no saved token 2ms
+ ✓ src/api/client.test.js > api client > clears the saved login and notifies the app on a 401 for a logged-in user 4ms
+ ✓ src/api/client.test.js > api client > does not treat a failed login (401 without a saved token) as an expired session 2ms
+ ✓ src/utils/eventForm.test.js > validateEventForm > passes for valid values 6ms
+ ✓ src/utils/eventForm.test.js > validateEventForm > requires every field 1ms
+ ✓ src/utils/eventForm.test.js > validateEventForm > treats whitespace-only text as missing 1ms
+ ✓ src/utils/eventForm.test.js > validateEventForm > rejects a negative or non-numeric price but accepts 0 1ms
+ ✓ src/utils/eventForm.test.js > validateEventForm > requires seats to be a whole number of 0 or more 1ms
+ ✓ src/utils/eventForm.test.js > validateEventForm > requires a future date when creating, but not when editing 1ms
+ ✓ src/utils/eventForm.test.js > date conversion > sends the local datetime as an ISO string 1ms
+ ✓ src/utils/eventForm.test.js > date conversion > converts an ISO string back to local time for editing 1ms
+ ✓ src/utils/eventForm.test.js > toEventPayload > trims text and converts numbers 1ms
+ ✓ src/utils/eventForm.test.js > toFormValues > pre-fills from an event, matching the category case-insensitively 2ms
+ ✓ src/components/events/EventFilters.test.jsx > EventFilters > has a labelled control for every filter 175ms
+ ✓ src/components/admin/EventForm.test.jsx > EventForm > offers the four categories 416ms
+ ✓ src/components/events/EventFilters.test.jsx > EventFilters > offers all categories plus the four event categories 290ms
+ ✓ src/components/admin/EventForm.test.jsx > EventForm > shows a message under every empty field and does not submit 160ms
+ ✓ src/components/events/EventFilters.test.jsx > EventFilters > reports a changed text filter 112ms
+ ✓ src/components/events/EventFilters.test.jsx > EventFilters > reports a chosen category, date and price 125ms
+ ✓ src/components/events/EventCard.test.jsx > EventCard > shows the name, venue and category 264ms
+ ✓ src/components/events/EventCard.test.jsx > EventCard > formats the date and time readably 11ms
+ ✓ src/components/events/EventCard.test.jsx > EventCard > formats the price in rupees 10ms
+ ✓ src/components/events/EventCard.test.jsx > EventCard > shows decimals only when the price has them 9ms
+ ✓ src/components/events/EventCard.test.jsx > EventCard > shows the seats left without any badge when plenty remain 12ms
+ ✓ src/components/events/EventCard.test.jsx > EventCard > shows a "Few left" badge at 10 seats or fewer 10ms
+ ✓ src/components/events/EventCard.test.jsx > EventCard > does not show "Few left" at 11 seats 6ms
+ ✓ src/components/events/EventCard.test.jsx > EventCard > uses the singular for one seat 7ms
+ ✓ src/components/events/EventCard.test.jsx > EventCard > shows a "Sold out" badge when no seats are left 10ms
+ ✓ src/components/Modal.test.jsx > Modal > renders nothing when closed 38ms
+ ✓ src/pages/LoginPage.test.jsx > LoginPage > has labelled email and password fields and a link to register 338ms
+ ✓ src/components/events/BookingControls.test.jsx > BookingControls > availability > enables the picker and the Book button for an upcoming event with seats 273ms
+ ✓ src/components/events/BookingControls.test.jsx > BookingControls > availability > disables everything and says "Sold out" when there are no seats left 33ms
+ ✓ src/components/events/BookingControls.test.jsx > BookingControls > availability > disables everything and says "Event started" for an event that has already started 50ms
+ ✓ src/components/events/EventCard.test.jsx > EventCard > uses a different badge color for each category 30ms
+ ✓ src/components/events/EventCard.test.jsx > EventCard > has the booking controls in the booking area 31ms
+ ✓ src/components/events/EventFilters.test.jsx > EventFilters > clears the filters 105ms
+ ✓ src/components/events/EventFilters.test.jsx > EventFilters > has a Filters toggle for mobile 78ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > shows a header and loads the upcoming events from GET /api/events 461ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > shows skeleton cards while loading 19ms
+ ✓ src/components/Modal.test.jsx > Modal > is an accessible modal dialog named by its title 235ms
+ ✓ src/components/Modal.test.jsx > Modal > moves focus into the dialog when it opens 60ms
+ ✓ src/routes/AppRoutes.test.jsx > AppRoutes > unknown routes > shows a 404 page with a way back to Events for logged out 277ms
+ ✓ src/routes/AppRoutes.test.jsx > AppRoutes > unknown routes > shows a 404 page with a way back to Events for a regular user 35ms
+ ✓ src/routes/AppRoutes.test.jsx > AppRoutes > when logged out > redirects /events to the login page 42ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > loads the bookings from GET /api/bookings/me and shows their details 339ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > shows skeletons while loading 11ms
+ ✓ src/components/events/BookingControls.test.jsx > BookingControls > availability > treats an event starting right now as started 19ms
+ ✓ src/components/events/BookingControls.test.jsx > BookingControls > quantity picker > cannot go below 1 64ms
+ ✓ src/pages/LoginPage.test.jsx > LoginPage > shows validation errors and does not call the API when the form is empty 168ms
+ ✓ src/components/Modal.test.jsx > Modal > closes on Escape 40ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > renders the correct status chips 94ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > fades cancelled and past bookings but not active ones 55ms
+ ✓ src/routes/AppRoutes.test.jsx > AppRoutes > when logged out > redirects /bookings to the login page 24ms
+ ✓ src/routes/AppRoutes.test.jsx > AppRoutes > when logged out > redirects /admin to the login page 21ms
+ ✓ src/routes/AppRoutes.test.jsx > AppRoutes > when logged out > redirects the root path to the login page 21ms
+ ✓ src/routes/AppRoutes.test.jsx > AppRoutes > when logged out > shows the login and register pages 41ms
+ ✓ src/App.test.jsx > App > shows the login page and no navbar when logged out 287ms
+ ✓ src/App.test.jsx > App > shows a footer on every page 65ms
+ ✓ src/pages/AdminPage.test.jsx > AdminPage > loads upcoming events into a management table 438ms
+ ✓ src/components/Modal.test.jsx > Modal > closes when the backdrop is clicked, but not when the dialog itself is clicked 108ms
+ ✓ src/routes/AppRoutes.test.jsx > AppRoutes > when logged in as a regular user > shows the events and bookings pages 56ms
+ ✓ src/routes/AppRoutes.test.jsx > AppRoutes > when logged in as a regular user > shows the bookings page 21ms
+ ✓ src/routes/AppRoutes.test.jsx > AppRoutes > when logged in as a regular user > redirects /admin to the events page 36ms
+ ✓ src/App.test.jsx > App > sets the document title from the page heading 60ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > shows the Cancel button only when cancellable is true 72ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > shows the number of active bookings and tickets held 37ms
+ ✓ src/pages/AdminPage.test.jsx > AdminPage > shows stat cards: upcoming events, seats available, sold out 101ms
+ ✓ src/components/events/BookingControls.test.jsx > BookingControls > quantity picker > cannot go above the seats available 189ms
+ ✓ src/routes/AppRoutes.test.jsx > AppRoutes > when logged in as a regular user > redirects /login to the events page 31ms
+ ✓ src/routes/AppRoutes.test.jsx > AppRoutes > when logged in as a regular user > redirects /register to the events page 26ms
+ ✓ src/routes/AppRoutes.test.jsx > AppRoutes > when logged in as a regular user > redirects / to the events page 18ms
+ ✓ src/routes/AppRoutes.test.jsx > AppRoutes > when logged in as an admin > shows the admin page 22ms
+ ✓ src/routes/AppRoutes.test.jsx > AppRoutes > when the saved token is no longer valid > clears the saved login and sends the user to the login page 26ms
+ ✓ src/components/Modal.test.jsx > Modal > keeps keyboard focus inside while open (Tab and Shift+Tab wrap around) 172ms
+ ✓ src/pages/RegisterPage.test.jsx > RegisterPage > validates the form before calling the API 348ms
+ ✓ src/App.test.jsx > App > shows the navbar for a regular user without the Admin link 107ms
+ ✓ src/App.test.jsx > App > shows the Admin link for an admin 56ms
+ ✓ src/components/Modal.test.jsx > Modal > does not close on Escape or backdrop click when it is not dismissible 111ms
+ ✓ src/components/Modal.test.jsx > Modal > returns focus to the element that opened it 13ms
+ ✓ src/components/events/BookingControls.test.jsx > BookingControls > quantity picker > goes up and down within the limits 168ms
+ ✓ src/App.test.jsx > App > logs out and returns to the login page 128ms
+ ✓ src/App.test.jsx > App > opens the hamburger menu on mobile 77ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > switches between All, Active and Cancelled 236ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > shows a friendly empty state with a Browse events button 65ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > toasts the API message when loading fails 15ms
+ ✓ src/pages/LoginPage.test.jsx > LoginPage > rejects an invalid email address 503ms
+ ✓ src/components/events/BookingControls.test.jsx > BookingControls > confirmation modal > shows the event details, number of tickets, price per ticket and the correct total 166ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > cancelling > asks for confirmation and says how many tickets will be returned 84ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > searches once, after the user stops typing, with the matching params 649ms
+ ✓ src/pages/AdminPage.test.jsx > AdminPage > filters the table by name or code 417ms
+ ✓ src/pages/AdminPage.test.jsx > AdminPage > shows stacked cards on mobile 53ms
+ ✓ src/components/events/BookingControls.test.jsx > BookingControls > confirmation modal > closes without booking when Cancel is clicked 117ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > cancelling > uses the singular for one ticket 78ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > cancelling > does nothing when the user keeps the booking 122ms
+ ✓ src/components/events/BookingControls.test.jsx > BookingControls > confirming > sends POST /api/events/:id/book with the ticket count 148ms
+ ✓ src/pages/RegisterPage.test.jsx > RegisterPage > registers and sends the user to the login page without logging them in 509ms
+ ✓ src/components/admin/EventForm.test.jsx > EventForm > rejects a negative price, fractional seats and a past date on create 1245ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > cancelling > calls POST /api/bookings/:id/cancel and marks that booking cancelled in place 115ms
+ ✓ src/components/events/BookingControls.test.jsx > BookingControls > confirming > shows a loading state and cannot be submitted twice 150ms
+ ✓ src/pages/LoginPage.test.jsx > LoginPage > rejects a password shorter than 6 characters 503ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > cancelling > shows a loading state on that booking only while the request runs 153ms
+ ✓ src/components/events/BookingControls.test.jsx > BookingControls > confirming > on success: toasts the total with a My Bookings link, closes, updates seats and resets the picker 186ms
+ ✓ src/components/events/BookingControls.test.jsx > BookingControls > confirming > on error: shows the API message in a toast and asks for a refresh 98ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > cancelling > shows the API message and keeps the booking when cancelling fails 133ms
+ ✓ src/pages/RegisterPage.test.jsx > RegisterPage > shows API errors 533ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > combines several filters into one search 676ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > on desktop > shows a table with a row per booking 97ms
+ ✓ src/pages/BookingsPage.test.jsx > BookingsPage > on desktop > cancels from the table too 190ms
+ ✓ src/pages/LoginPage.test.jsx > LoginPage > calls the login API, saves the session and goes to the events page 499ms
+ ✓ src/pages/AdminPage.test.jsx > AdminPage > creating > opens the form from New Event, posts the payload and adds the event to the table 893ms
+ ✓ src/components/admin/EventForm.test.jsx > EventForm > sends the right payload for create 795ms
+ ✓ src/components/admin/EventForm.test.jsx > EventForm > editing > is pre-filled, with the date shown in local time 18ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > goes back to GET /api/events when filters are cleared 596ms
+ ✓ src/pages/LoginPage.test.jsx > LoginPage > shows a single error string returned by the API 490ms
+ ✓ src/components/admin/EventForm.test.jsx > EventForm > editing > sends the edited payload, and allows a past date 345ms
+ ✓ src/pages/AdminPage.test.jsx > AdminPage > editing > opens a pre-filled form, PUTs to /api/events/:id and updates the row 518ms
+ ✓ src/pages/AdminPage.test.jsx > AdminPage > editing > shows a duplicate-code error from the server inside the form 143ms
+ ✓ src/pages/AdminPage.test.jsx > AdminPage > deleting > confirms with the event name, DELETEs and removes the row 160ms
+ ✓ src/utils/eventFilters.test.js > buildSearchParams > returns an empty object when no filters are set 4ms
+ ✓ src/utils/eventFilters.test.js > buildSearchParams > maps every filter to the matching query param 2ms
+ ✓ src/utils/eventFilters.test.js > buildSearchParams > includes only the filters that have a value 1ms
+ ✓ src/utils/eventFilters.test.js > buildSearchParams > trims text and ignores blank values 1ms
+ ✓ src/utils/eventFilters.test.js > buildSearchParams > keeps a min price of 0 0ms
+ ✓ src/utils/eventFilters.test.js > hasActiveFilters > is false when nothing is set or only blanks are entered 0ms
+ ✓ src/utils/eventFilters.test.js > hasActiveFilters > is true when any filter has a value 0ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > shows an empty state with a clear button when nothing matches 555ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > shows a friendly message when there are no upcoming events at all 24ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > shows API errors as a toast 16ms
+ ✓ src/utils/bookings.test.js > isEventPassed > is true only for confirmed bookings whose event has started 2ms
+ ✓ src/utils/bookings.test.js > filterBookings > returns everything for "all" 1ms
+ ✓ src/utils/bookings.test.js > filterBookings > returns confirmed bookings for upcoming events for "active" 0ms
+ ✓ src/utils/bookings.test.js > filterBookings > returns cancelled bookings for "cancelled" 0ms
+ ✓ src/utils/bookings.test.js > summarizeBookings > counts active bookings and the tickets held in them 0ms
+ ✓ src/utils/bookings.test.js > summarizeBookings > is zero for no bookings 0ms
+ ✓ src/pages/LoginPage.test.jsx > LoginPage > shows every message when the API returns an errors array 503ms
+ ✓ src/pages/AdminPage.test.jsx > AdminPage > deleting > shows the 422 message in a toast and keeps the event when it has bookings 178ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > booking from a card > reduces that card's seats right away without refetching 142ms
+ ✓ src/api/bookings.test.js > bookEvent > POSTs { tickets } to /api/events/:id/book and returns the booking 5ms
+ ✓ src/api/bookings.test.js > getMyBookings > GETs /api/bookings/me and returns the list 1ms
+ ✓ src/api/bookings.test.js > cancelBooking > POSTs to /api/bookings/:id/cancel 1ms
+ ✓ src/pages/EventsPage.test.jsx > EventsPage > booking from a card > shows the API error and re-fetches the events so the seat count is correct 187ms
+ ✓ src/pages/AdminPage.test.jsx > AdminPage > adding seats > POSTs { seats: n } and updates the seat count 248ms
+ ✓ src/components/admin/EventForm.test.jsx > EventForm > shows server errors from the errors array inside the form and stays open 805ms
+ ✓ src/pages/LoginPage.test.jsx > LoginPage > disables the button and shows a loading label while signing in 493ms
+ ✓ src/pages/AdminPage.test.jsx > AdminPage > adding seats > rejects anything but a whole number of at least 1 449ms
+ ✓ src/pages/AdminPage.test.jsx > AdminPage > adding seats > shows a server error inside the modal 215ms
+ ✓ src/pages/AdminPage.test.jsx > AdminPage > toasts when loading fails 13ms
+ ✓ src/components/admin/EventForm.test.jsx > EventForm > disables the button while saving so it cannot be double submitted 771ms
+ ✓ src/components/admin/EventForm.test.jsx > EventForm > calls onCancel 63ms
+
+ Test Files  18 passed (18)
+      Tests  154 passed (154)
+   Start at  19:18:07
+   Duration  9.34s (environment 56%, tests 23%, setup 11%, import 9%, transform 1%, worker 1%)
+
+Environment  jsdom was created 18 times · 58.67s total, 56% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
