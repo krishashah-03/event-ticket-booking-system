@@ -88,20 +88,5 @@ test:
 # for a full overview on how database connection configuration can be specified.
 #
 production:
-  primary: &primary_production
-    <<: *default
-    database: event_booking
-    username: backend
-    password: <%= ENV["BACKEND_DATABASE_PASSWORD"] %>
-  cache:
-    <<: *primary_production
-    database: event_booking_cache
-    migrations_paths: db/cache_migrate
-  queue:
-    <<: *primary_production
-    database: event_booking_queue
-    migrations_paths: db/queue_migrate
-  cable:
-    <<: *primary_production
-    database: event_booking_cable
-    migrations_paths: db/cable_migrate
+  <<: *default
+  url: <%= ENV["DATABASE_URL"] %>
