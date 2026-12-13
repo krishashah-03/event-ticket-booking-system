@@ -88,6 +88,21 @@ RSpec.describe 'Events API (admin actions)', type: :request do
     end
   end
 
+  describe 'DELETE /api/events/:id (event with bookings)' do
+    let!(:event) { Event.create!(event_attributes) }
+    let!(:booking) { Booking.create!(user: regular_user, event: event, quantity: 2) }
+
+    it 'rejects deleting an event that has bookings with a clear 422 error' do
+      expect {
+        delete "/api/events/#{event.id}", headers: auth_headers_for(admin)
+      }.not_to change(Event, :count)
+
+      expect(response).to have_http_status(:unprocessable_content)
+      expect(json_body['errors']).to include('Event cannot be deleted because it has bookings')
+      expect(Booking.exists?(booking.id)).to be(true)
+    end
+  end
+
   describe 'PATCH /api/events/:id/add_seats' do
     let!(:event) { Event.create!(event_attributes) }
 
