@@ -1,1 +1,37 @@
+# ---- Secrets / environment (keep the *.example templates) ----
 .env
+.env.*
+!.env.example
+
+# ---- Rails backend: generated files, never commit ----
+backend/log/*
+!backend/log/.keep
+backend/tmp/*
+!backend/tmp/.keep
+backend/storage/*
+!backend/storage/.keep
+backend/.bundle/
+backend/vendor/bundle/
+backend/coverage/
+backend/public/assets/
+backend/config/master.key
+
+# ---- React frontend: generated files ----
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/coverage/
+*.local
+.vite/
+
+# ---- Logs ----
+*.log
+npm-debug.log*
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
