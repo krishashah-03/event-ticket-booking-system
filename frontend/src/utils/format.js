@@ -35,3 +35,7 @@ export function formatPrice(value) {
     maximumFractionDigits: 2,
   }).format(amount)
 }
+
+export function hasEventStarted(value, now = new Date()) {
+  return new Date(value) <= now
+}

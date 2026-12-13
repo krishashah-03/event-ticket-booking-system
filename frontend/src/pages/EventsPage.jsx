@@ -10,6 +10,10 @@ import { getErrorMessages } from '../utils/errors'
 
 const DEBOUNCE_MS = 400
 
+function fetchEvents(filters) {
+  return hasActiveFilters(filters) ? searchEvents(buildSearchParams(filters)) : getEvents()
+}
+
 export default function EventsPage() {
   // `filters` follows every keystroke; `appliedFilters` is what the API is actually called with.
   const [filters, setFilters] = useState(EMPTY_FILTERS)
@@ -30,11 +34,7 @@ export default function EventsPage() {
   useEffect(() => {
     let cancelled = false
 
-    const request = hasActiveFilters(appliedFilters)
-      ? searchEvents(buildSearchParams(appliedFilters))
-      : getEvents()
-
-    request
+    fetchEvents(appliedFilters)
       .then((data) => {
         if (!cancelled) setEvents(Array.isArray(data) ? data : [])
       })
@@ -50,6 +50,22 @@ export default function EventsPage() {
     }
   }, [appliedFilters])
 
+  // A booking succeeded: show the reduced seat count straight away.
+  const handleBooked = (eventId, tickets) => {
+    setEvents((current) =>
+      current.map((event) =>
+        event.id === eventId ? { ...event, available_seats: Math.max(0, event.available_seats - tickets) } : event,
+      ),
+    )
+  }
+
+  // A booking failed (e.g. the seats were taken): re-fetch quietly so the counts are correct.
+  const refreshEvents = () => {
+    fetchEvents(appliedFilters)
+      .then((data) => setEvents(Array.isArray(data) ? data : []))
+      .catch((error) => toast.error(getErrorMessages(error).join(' ')))
+  }
+
   const clearFilters = () => {
     setFilters(EMPTY_FILTERS)
     setAppliedFilters(EMPTY_FILTERS)
@@ -64,7 +80,7 @@ export default function EventsPage() {
         {!loading && events.length === 0 ? (
           <EmptyState filtered={hasActiveFilters(appliedFilters)} onClear={clearFilters} />
         ) : (
-          <EventGrid events={events} loading={loading} />
+          <EventGrid events={events} loading={loading} onBooked={handleBooked} onBookingFailed={refreshEvents} />
         )}
       </div>
     </PageShell>

@@ -2,9 +2,11 @@ import { fireEvent, render, screen, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import toast from 'react-hot-toast'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
+import * as bookingsApi from '../api/bookings'
 import * as eventsApi from '../api/events'
 import EventsPage from './EventsPage'
 
+vi.mock('../api/bookings')
 vi.mock('../api/events')
 vi.mock('react-hot-toast', () => ({ default: { error: vi.fn(), success: vi.fn() } }))
 
@@ -123,5 +125,40 @@ describe('EventsPage', () => {
     render(<EventsPage />)
 
     await waitFor(() => expect(toast.error).toHaveBeenCalledWith('Something broke'))
+  })
+
+  describe('booking from a card', () => {
+    async function bookFirstEvent(user) {
+      await screen.findByRole('heading', { name: 'Summer Rock Festival' })
+      await user.click(screen.getAllByRole('button', { name: 'Book' })[0])
+      await user.click(screen.getByRole('button', { name: 'Confirm booking' }))
+    }
+
+    it('reduces that card\'s seats right away without refetching', async () => {
+      bookingsApi.bookEvent.mockResolvedValue({ id: 1 })
+      const user = userEvent.setup()
+      render(<EventsPage />)
+
+      await bookFirstEvent(user)
+
+      expect(bookingsApi.bookEvent).toHaveBeenCalledWith(1, 1)
+      expect(await screen.findByText('49 seats left')).toBeInTheDocument()
+      expect(eventsApi.getEvents).toHaveBeenCalledTimes(1)
+    })
+
+    it('shows the API error and re-fetches the events so the seat count is correct', async () => {
+      eventsApi.getEvents
+        .mockResolvedValueOnce([rockFestival, hamlet])
+        .mockResolvedValueOnce([{ ...rockFestival, available_seats: 0 }, hamlet])
+      bookingsApi.bookEvent.mockRejectedValue({ response: { data: { errors: ['Not enough seats available'] } } })
+      const user = userEvent.setup()
+      render(<EventsPage />)
+
+      await bookFirstEvent(user)
+
+      await waitFor(() => expect(toast.error).toHaveBeenCalledWith('Not enough seats available'))
+      await waitFor(() => expect(eventsApi.getEvents).toHaveBeenCalledTimes(2))
+      expect(await screen.findByText('0 seats left')).toBeInTheDocument()
+    })
   })
 })

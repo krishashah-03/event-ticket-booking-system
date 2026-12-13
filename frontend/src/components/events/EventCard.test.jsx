@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
 import { describe, expect, it } from 'vitest'
 import EventCard from './EventCard'
 
@@ -74,7 +74,8 @@ describe('EventCard', () => {
   it('shows a "Sold out" badge when no seats are left', () => {
     renderCard({ available_seats: 0 })
 
-    expect(screen.getByText('Sold out')).toBeInTheDocument()
+    // The Book button also says "Sold out"; the badge is the <span>.
+    expect(screen.getByText('Sold out', { selector: 'span' })).toBeInTheDocument()
     expect(screen.queryByText('Few left')).not.toBeInTheDocument()
   })
 
@@ -89,9 +90,9 @@ describe('EventCard', () => {
     expect(new Set(classNames).size).toBe(4)
   })
 
-  it('leaves a marked spot for the Book button', () => {
+  it('has the booking controls in the booking area', () => {
     renderCard()
 
-    expect(screen.getByTestId('book-slot')).toBeInTheDocument()
+    expect(within(screen.getByTestId('book-slot')).getByRole('button', { name: 'Book' })).toBeInTheDocument()
   })
 })

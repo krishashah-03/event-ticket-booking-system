@@ -1,4 +1,5 @@
 import { formatEventDate, formatPrice } from '../../utils/format'
+import BookingControls from './BookingControls'
 import CategoryBadge from './CategoryBadge'
 
 const FEW_LEFT_THRESHOLD = 10
@@ -7,7 +8,7 @@ function SeatsLeft({ seats }) {
   return <span>{seats === 1 ? '1 seat left' : `${seats} seats left`}</span>
 }
 
-export default function EventCard({ event }) {
+export default function EventCard({ event, onBooked, onBookingFailed }) {
   const soldOut = event.available_seats === 0
   const fewLeft = !soldOut && event.available_seats <= FEW_LEFT_THRESHOLD
 
@@ -34,12 +35,8 @@ export default function EventCard({ event }) {
         </p>
       </div>
 
-      {/* The Book button goes in this spot in the next step. */}
-      <div
-        data-testid="book-slot"
-        className="mt-4 rounded-lg border border-dashed border-slate-300 px-3 py-2 text-center text-xs text-slate-400"
-      >
-        Book button goes here
+      <div data-testid="book-slot" className="mt-4 border-t border-slate-100 pt-4">
+        <BookingControls event={event} onBooked={onBooked} onBookingFailed={onBookingFailed} />
       </div>
     </article>
   )
