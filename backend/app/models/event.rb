@@ -11,4 +11,10 @@ class Event < ApplicationRecord
 
   scope :upcoming, -> { where("event_date_time > ?", Time.current) }
   scope :search_by_name, ->(term) { where("name ILIKE ?", "%#{sanitize_sql_like(term)}%") }
+  scope :search_by_venue, ->(term) { where("venue ILIKE ?", "%#{sanitize_sql_like(term)}%") }
+  scope :search_by_category, ->(term) { where("category ILIKE ?", "%#{sanitize_sql_like(term)}%") }
+  scope :starting_from, ->(time) { where("event_date_time >= ?", time) }
+  scope :starting_until, ->(time) { where("event_date_time <= ?", time) }
+  scope :priced_at_least, ->(price) { where("ticket_price >= ?", price) }
+  scope :priced_at_most, ->(price) { where("ticket_price <= ?", price) }
 end

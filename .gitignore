@@ -1,1 +1,40 @@
+# ---------- Secrets (never commit) ----------
 .env
+.env.*
+!.env.example
+backend/config/master.key
+backend/config/credentials/*.key
+
+# ---------- Rails generated files ----------
+backend/log/*
+!backend/log/.keep
+backend/tmp/*
+!backend/tmp/.keep
+!backend/tmp/pids/
+backend/tmp/pids/*
+!backend/tmp/pids/.keep
+!backend/tmp/storage/
+backend/tmp/storage/*
+!backend/tmp/storage/.keep
+backend/storage/*
+!backend/storage/.keep
+backend/public/assets
+backend/.byebug_history
+backend/coverage/
+
+# ---------- Bundler ----------
+backend/.bundle/
+backend/vendor/bundle/
+
+# ---------- Frontend (React / Vite) ----------
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+*.local
+
+# ---------- Editor / OS ----------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

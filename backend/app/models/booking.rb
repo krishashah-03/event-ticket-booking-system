@@ -2,7 +2,7 @@ class Booking < ApplicationRecord
   belongs_to :user
   belongs_to :event
 
-  before_validation :calculate_total_price
+  before_validation :calculate_total_price, on: :create
 
   validates :quantity, numericality: { only_integer: true, greater_than: 0 }
 
