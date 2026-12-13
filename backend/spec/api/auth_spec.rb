@@ -33,6 +33,16 @@ RSpec.describe 'Authentication API', type: :request do
       expect(json_body['errors']).to include(a_string_matching(/email.*already been taken/i))
       expect(json_body).not_to have_key('token')
     end
+
+    it 'does not let a user assign themselves the admin role' do
+      post '/api/auth/register',
+           params: { email_address: email, password: password, role: 'admin' },
+           as: :json
+
+      expect(response).to have_http_status(:created)
+      expect(User.find_by(email_address: email)).not_to be_admin
+      expect(User.find_by(email_address: email).role).to eq('user')
+    end
   end
 
   describe 'POST /api/auth/login' do
@@ -55,6 +65,57 @@ RSpec.describe 'Authentication API', type: :request do
       expect(response).to have_http_status(:unauthorized)
       expect(json_body['error']).to be_present
       expect(json_body).not_to have_key('token')
+    end
+  end
+
+  describe 'user details in auth responses' do
+    it 'returns the new user id, email and role with the token on register' do
+      post '/api/auth/register',
+           params: { email_address: email, password: password },
+           as: :json
+
+      user = User.find_by!(email_address: email)
+      expect(json_body['token']).to be_present
+      expect(json_body['user']).to eq(
+        'id' => user.id, 'email_address' => email, 'role' => 'user'
+      )
+      expect(json_body['user']).not_to have_key('password_digest')
+    end
+
+    it 'returns the user id, email and role with the token on login' do
+      user = User.create!(email_address: email, password: password, role: 'admin')
+
+      post '/api/auth/login',
+           params: { email_address: email, password: password },
+           as: :json
+
+      expect(json_body['token']).to be_present
+      expect(json_body['user']).to eq(
+        'id' => user.id, 'email_address' => email, 'role' => 'admin'
+      )
+    end
+  end
+
+  describe 'GET /api/auth/me' do
+    it 'returns the logged-in user' do
+      user = User.create!(email_address: email, password: password)
+
+      get '/api/auth/me', headers: { 'Authorization' => "Bearer #{JsonWebToken.encode({ user_id: user.id })}" }
+
+      expect(response).to have_http_status(:ok)
+      expect(json_body['user']).to eq('id' => user.id, 'email_address' => email, 'role' => 'user')
+    end
+
+    it 'rejects a request without a token' do
+      get '/api/auth/me'
+
+      expect(response).to have_http_status(:unauthorized)
+    end
+
+    it 'rejects a request with an invalid token' do
+      get '/api/auth/me', headers: { 'Authorization' => 'Bearer not-a-valid-token' }
+
+      expect(response).to have_http_status(:unauthorized)
     end
   end
 
