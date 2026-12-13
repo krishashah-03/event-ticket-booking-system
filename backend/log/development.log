@@ -226,3 +226,713 @@ Using vips to process variants requires the libvips library. Please install libv
   [1m[35mSQL (0.2ms)[0m  [1m[35mSET search_path TO "$user", public /*application='Backend'*/[0m
   [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO public /*application='Backend'*/[0m
   [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO "$user", public /*application='Backend'*/[0m
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+  [1m[35m (0.3ms)[0m  [1m[34mSELECT pg_try_advisory_lock(3491872730706901485) /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (2.3ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (2.2ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[34mSELECT pg_advisory_unlock(3491872730706901485) /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.2ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO public /*application='Backend'*/[0m
+  [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO "$user", public /*application='Backend'*/[0m
+  [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO public /*application='Backend'*/[0m
+  [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO "$user", public /*application='Backend'*/[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+  [1m[36mActiveRecord::SchemaMigration Load (1.6ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (1.4ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.2ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.2ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.3ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.3ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[35mSQL (0.4ms)[0m  [1m[35mSET search_path TO public /*application='Backend'*/[0m
+  [1m[35m (5692.6ms)[0m  [1m[35mDROP DATABASE IF EXISTS "event_booking" /*application='Backend'*/[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+  [1m[36mActiveRecord::SchemaMigration Load (1.8ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (1.7ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.2ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.2ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.2ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.2ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[35mSQL (0.4ms)[0m  [1m[35mSET search_path TO public /*application='Backend'*/[0m
+  [1m[35m (396.9ms)[0m  [1m[35mDROP DATABASE IF EXISTS "event_booking" /*application='Backend'*/[0m
+  [1m[35m (764.6ms)[0m  [1m[35mCREATE DATABASE "event_booking" ENCODING = 'unicode' /*application='Backend'*/[0m
+  [1m[35mSQL (110.7ms)[0m  [1m[35mCREATE EXTENSION IF NOT EXISTS "plpgsql" SCHEMA pg_catalog /*application='Backend'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mDROP TABLE IF EXISTS "bookings" CASCADE /*application='Backend'*/[0m
+  [1m[35m (66.9ms)[0m  [1m[35mCREATE TABLE "bookings" ("id" bigserial primary key, "user_id" bigint NOT NULL, "event_id" bigint NOT NULL, "quantity" integer NOT NULL, "total_price" decimal(10,2) NOT NULL, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL, "status" character varying DEFAULT 'confirmed' NOT NULL) /*application='Backend'*/[0m
+  [1m[35m (1.3ms)[0m  [1m[35mCREATE INDEX "index_bookings_on_event_id" ON "bookings" ("event_id") /*application='Backend'*/[0m
+  [1m[35m (1.2ms)[0m  [1m[35mCREATE INDEX "index_bookings_on_user_id" ON "bookings" ("user_id") /*application='Backend'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[35mDROP TABLE IF EXISTS "events" CASCADE /*application='Backend'*/[0m
+  [1m[35m (4.8ms)[0m  [1m[35mCREATE TABLE "events" ("id" bigserial primary key, "event_code" character varying, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL, "name" character varying, "category" character varying, "venue" character varying, "event_date_time" timestamp(6), "ticket_price" decimal(10,2), "available_seats" integer) /*application='Backend'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mDROP TABLE IF EXISTS "users" CASCADE /*application='Backend'*/[0m
+  [1m[35m (3.7ms)[0m  [1m[35mCREATE TABLE "users" ("id" bigserial primary key, "email_address" character varying NOT NULL, "password_digest" character varying NOT NULL, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL, "role" character varying DEFAULT 'user' NOT NULL) /*application='Backend'*/[0m
+  [1m[35m (1.6ms)[0m  [1m[35mCREATE UNIQUE INDEX "index_users_on_email_address" ON "users" ("email_address") /*application='Backend'*/[0m
+  [1m[35m (5.6ms)[0m  [1m[35mALTER TABLE "bookings" ADD CONSTRAINT "fk_rails_ed4eb3baca"
+FOREIGN KEY ("event_id")
+  REFERENCES "events" ("id")
+ /*application='Backend'*/[0m
+  [1m[35m (2.0ms)[0m  [1m[35mALTER TABLE "bookings" ADD CONSTRAINT "fk_rails_ef0571f117"
+FOREIGN KEY ("user_id")
+  REFERENCES "users" ("id")
+ /*application='Backend'*/[0m
+  [1m[35m (4.4ms)[0m  [1m[35mCREATE TABLE "schema_migrations" ("version" character varying NOT NULL PRIMARY KEY) /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.9ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[35m (0.9ms)[0m  [1m[32mINSERT INTO "schema_migrations" (version) VALUES (20261212000600) /*application='Backend'*/[0m
+  [1m[35m (0.7ms)[0m  [1m[32mINSERT INTO "schema_migrations" (version) VALUES
+(20261212000500),
+(20261212000400),
+(20261212000300),
+(20261212000200),
+(20261212000100),
+(20261212000000); /*application='Backend'*/[0m
+  [1m[35m (3.6ms)[0m  [1m[35mCREATE TABLE "ar_internal_metadata" ("key" character varying NOT NULL PRIMARY KEY, "value" character varying, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL) /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (1.2ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Create (0.8ms)[0m  [1m[32mINSERT INTO "ar_internal_metadata" ("key", "value", "created_at", "updated_at") VALUES ('environment', 'development', '2026-12-13 09:15:57.193265', '2026-12-13 09:15:57.193268') RETURNING "key" /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.2ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Update (0.6ms)[0m  [1m[33mUPDATE "ar_internal_metadata" SET "value" = 'test', "updated_at" = '2026-12-13 09:15:57.198531' WHERE "ar_internal_metadata"."key" = 'environment' /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.3ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'schema_sha1' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Create (0.4ms)[0m  [1m[32mINSERT INTO "ar_internal_metadata" ("key", "value", "created_at", "updated_at") VALUES ('schema_sha1', 'a07f563f92f8dab02c011272236f4e75c5d5f1ce', '2026-12-13 09:15:57.202073', '2026-12-13 09:15:57.202075') RETURNING "key" /*application='Backend'*/[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+Started GET "/" for 127.0.0.1 at 2026-12-13 14:55:40 +0530
+  [1m[36mActiveRecord::SchemaMigration Load (4.4ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+Processing by Rails::WelcomeController#index as HTML
+  Rendering C:/Ruby34-x64/lib/ruby/gems/3.4.0/gems/railties-8.1.4.1/lib/rails/templates/rails/welcome/index.html.erb
+  Rendered C:/Ruby34-x64/lib/ruby/gems/3.4.0/gems/railties-8.1.4.1/lib/rails/templates/rails/welcome/index.html.erb (Duration: 1.4ms | GC: 0.0ms)
+Completed 200 OK in 318ms (Views: 103.0ms | ActiveRecord: 0.0ms (0 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/icon.png" for 127.0.0.1 at 2026-12-13 14:55:41 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/icon.png"):
+  
+Started GET "/api/auth/login" for 127.0.0.1 at 2026-12-13 14:55:58 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/api/auth/login"):
+  
+Started GET "/favicon.ico" for 127.0.0.1 at 2026-12-13 14:55:59 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started GET "/api/auth/login" for ::1 at 2026-12-13 14:56:26 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/api/auth/login"):
+  
+Started GET "/favicon.ico" for ::1 at 2026-12-13 14:56:26 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/favicon.ico"):
+  
+Started POST "/api/auth/login" for ::1 at 2026-12-13 15:01:04 +0530
+Processing by Api::AuthController#login as */*
+  Parameters: {"email" => "[FILTERED]", "password" => "[FILTERED]", "auth" => {"email" => "[FILTERED]", "password" => "[FILTERED]"}}
+  [1m[36mUser Load (8.6ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."email_address" = '' LIMIT 1 /*action='login',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:16:in 'Api::AuthController#login'
+Completed 401 Unauthorized in 516ms (Views: 2.2ms | ActiveRecord: 101.6ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/auth/login" for ::1 at 2026-12-13 15:01:44 +0530
+Processing by Api::AuthController#login as JSON
+  Parameters: {"email" => "[FILTERED]", "password" => "[FILTERED]", "auth" => {"email" => "[FILTERED]", "password" => "[FILTERED]"}}
+  [1m[36mUser Load (0.7ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."email_address" = '' LIMIT 1 /*action='login',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:16:in 'Api::AuthController#login'
+Completed 401 Unauthorized in 4ms (Views: 0.3ms | ActiveRecord: 0.7ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/auth/register" for ::1 at 2026-12-13 15:03:40 +0530
+Processing by Api::AuthController#register as JSON
+  Parameters: {"user" => {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin"}, "auth" => {"user" => {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin"}}}
+[31mUnpermitted parameters: :user, :auth. Context: { controller: Api::AuthController, action: register, request: #<ActionDispatch::Request:0x00000278d2b72da0>, params: {"user" => {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin"}, "controller" => "api/auth", "action" => "register", "auth" => {"user" => {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin"}}} }[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mBEGIN /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mUser Exists? (6.4ms)[0m  [1m[34mSELECT 1 AS one FROM "users" WHERE "users"."email_address" IS NULL LIMIT 1 /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mTRANSACTION (0.8ms)[0m  [1m[31mROLLBACK /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+Completed 422 Unprocessable Content in 57ms (Views: 0.2ms | ActiveRecord: 37.4ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/auth/register" for ::1 at 2026-12-13 15:03:53 +0530
+Processing by Api::AuthController#register as JSON
+  Parameters: {"user" => {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin"}, "auth" => {"user" => {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin"}}}
+[31mUnpermitted parameters: :user, :auth. Context: { controller: Api::AuthController, action: register, request: #<ActionDispatch::Request:0x00000278d28b6ff8>, params: {"user" => {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin"}, "controller" => "api/auth", "action" => "register", "auth" => {"user" => {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin"}}} }[0m
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[35mBEGIN /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mUser Exists? (5.8ms)[0m  [1m[34mSELECT 1 AS one FROM "users" WHERE "users"."email_address" IS NULL LIMIT 1 /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[31mROLLBACK /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+Completed 422 Unprocessable Content in 15ms (Views: 0.2ms | ActiveRecord: 6.7ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/auth/register" for ::1 at 2026-12-13 15:04:16 +0530
+Processing by Api::AuthController#register as */*
+  Parameters: {"user" => {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin"}, "auth" => {"user" => {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin"}}}
+[31mUnpermitted parameters: :user, :auth. Context: { controller: Api::AuthController, action: register, request: #<ActionDispatch::Request:0x00000278d0886d78>, params: {"user" => {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin"}, "controller" => "api/auth", "action" => "register", "auth" => {"user" => {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin"}}} }[0m
+  [1m[36mTRANSACTION (0.7ms)[0m  [1m[35mBEGIN /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mUser Exists? (6.0ms)[0m  [1m[34mSELECT 1 AS one FROM "users" WHERE "users"."email_address" IS NULL LIMIT 1 /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mTRANSACTION (0.5ms)[0m  [1m[31mROLLBACK /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+Completed 422 Unprocessable Content in 20ms (Views: 0.2ms | ActiveRecord: 7.1ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/auth/register" for ::1 at 2026-12-13 15:05:13 +0530
+Processing by Api::AuthController#register as */*
+  Parameters: {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin", "auth" => {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin"}}
+[31mUnpermitted parameters: :email, :role, :auth. Context: { controller: Api::AuthController, action: register, request: #<ActionDispatch::Request:0x00000278d0195000>, params: {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin", "controller" => "api/auth", "action" => "register", "auth" => {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin"}} }[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mBEGIN /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mUser Exists? (7.1ms)[0m  [1m[34mSELECT 1 AS one FROM "users" WHERE "users"."email_address" IS NULL LIMIT 1 /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[31mROLLBACK /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+Completed 422 Unprocessable Content in 534ms (Views: 0.2ms | ActiveRecord: 7.9ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/auth/register" for ::1 at 2026-12-13 15:05:28 +0530
+Processing by Api::AuthController#register as JSON
+  Parameters: {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin", "auth" => {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin"}}
+[31mUnpermitted parameters: :email, :role, :auth. Context: { controller: Api::AuthController, action: register, request: #<ActionDispatch::Request:0x00000278cf1edad0>, params: {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin", "controller" => "api/auth", "action" => "register", "auth" => {"email" => "[FILTERED]", "password" => "[FILTERED]", "role" => "admin"}} }[0m
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mBEGIN /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mUser Exists? (7.1ms)[0m  [1m[34mSELECT 1 AS one FROM "users" WHERE "users"."email_address" IS NULL LIMIT 1 /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[31mROLLBACK /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+Completed 422 Unprocessable Content in 480ms (Views: 0.3ms | ActiveRecord: 8.1ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/auth/register" for ::1 at 2026-12-13 15:07:13 +0530
+Processing by Api::AuthController#register as JSON
+  Parameters: {"email_address" => "[FILTERED]", "password" => "[FILTERED]", "auth" => {"email_address" => "[FILTERED]", "password" => "[FILTERED]"}}
+[31mUnpermitted parameter: :auth. Context: { controller: Api::AuthController, action: register, request: #<ActionDispatch::Request:0x00000278d2fbfca0>, params: {"email_address" => "[FILTERED]", "password" => "[FILTERED]", "controller" => "api/auth", "action" => "register", "auth" => {"email_address" => "[FILTERED]", "password" => "[FILTERED]"}} }[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mBEGIN /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mUser Exists? (3.9ms)[0m  [1m[34mSELECT 1 AS one FROM "users" WHERE "users"."email_address" = 'admin@example.com' LIMIT 1 /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mUser Create (0.7ms)[0m  [1m[32mINSERT INTO "users" ("email_address", "password_digest", "created_at", "updated_at", "role") VALUES ('admin@example.com', '$2a$12$LU9fJZNmcSyTy2BPZd/N4e.RSDD6wS6ThO5UjDu6v5Qt7RPcEVSlm', '2026-12-13 09:37:13.975795', '2026-12-13 09:37:13.975795', 'user') RETURNING "id" /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mTRANSACTION (2.0ms)[0m  [1m[35mCOMMIT /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+Completed 201 Created in 374ms (Views: 0.1ms | ActiveRecord: 7.0ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/auth/login" for ::1 at 2026-12-13 15:07:50 +0530
+Processing by Api::AuthController#login as JSON
+  Parameters: {"email_address" => "[FILTERED]", "password" => "[FILTERED]", "auth" => {"email_address" => "[FILTERED]", "password" => "[FILTERED]"}}
+  [1m[36mUser Load (0.8ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."email_address" = 'admin@example.com' LIMIT 1 /*action='login',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:16:in 'Api::AuthController#login'
+Completed 200 OK in 514ms (Views: 0.2ms | ActiveRecord: 0.8ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/events" for ::1 at 2026-12-13 15:08:53 +0530
+Processing by Api::EventsController#index as JSON
+  Parameters: {"email_address" => "[FILTERED]", "password" => "[FILTERED]", "event" => {}}
+  [1m[36mUser Load (0.6ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 27 LIMIT 1 /*action='index',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+  [1m[36mEvent Load (2.6ms)[0m  [1m[34mSELECT "events".* FROM "events" WHERE (event_date_time > '2026-12-13 09:38:53.244234') ORDER BY "events"."event_date_time" ASC /*action='index',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/api/events_controller.rb:11:in 'Api::EventsController#index'
+Completed 200 OK in 14ms (Views: 5.1ms | ActiveRecord: 5.1ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+Started GET "/api/events" for ::1 at 2026-12-13 15:15:11 +0530
+Processing by Api::EventsController#index as JSON
+  Parameters: {"event_code" => "EVT101", "name" => "Tech Summit 2027", "venue" => "Ahmedabad", "category" => "conference", "event_date_time" => "2027-06-15T10:00:00", "ticket_price" => 500, "available_seats" => 100, "event" => {"event_code" => "EVT101", "name" => "Tech Summit 2027", "category" => "conference", "venue" => "Ahmedabad", "event_date_time" => "2027-06-15T10:00:00", "ticket_price" => 500, "available_seats" => 100}}
+  [1m[36mUser Load (139.3ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 27 LIMIT 1 /*action='index',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+  [1m[36mEvent Load (3.5ms)[0m  [1m[34mSELECT "events".* FROM "events" WHERE (event_date_time > '2026-12-13 09:45:11.193644') AND (name ILIKE '%Tech Summit 2027%') AND (venue ILIKE '%Ahmedabad%') AND (category ILIKE '%conference%') ORDER BY "events"."event_date_time" ASC /*action='index',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/api/events_controller.rb:11:in 'Api::EventsController#index'
+Completed 200 OK in 157ms (Views: 5.0ms | ActiveRecord: 155.9ms (2 queries, 0 cached) | GC: 0.2ms)
+
+
+Started POST "/api/events" for ::1 at 2026-12-13 15:15:17 +0530
+Processing by Api::EventsController#create as JSON
+  Parameters: {"event_code" => "EVT101", "name" => "Tech Summit 2027", "venue" => "Ahmedabad", "category" => "conference", "event_date_time" => "2027-06-15T10:00:00", "ticket_price" => 500, "available_seats" => 100, "event" => {"event_code" => "EVT101", "name" => "Tech Summit 2027", "category" => "conference", "venue" => "Ahmedabad", "event_date_time" => "2027-06-15T10:00:00", "ticket_price" => 500, "available_seats" => 100}}
+  [1m[36mUser Load (0.6ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 27 LIMIT 1 /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+Filter chain halted as :require_admin! rendered or redirected
+Completed 403 Forbidden in 4ms (ActiveRecord: 0.6ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/events" for ::1 at 2026-12-13 15:15:52 +0530
+Processing by Api::EventsController#create as JSON
+  Parameters: {"event_code" => "EVT101", "name" => "Tech Summit 2027", "venue" => "Ahmedabad", "category" => "conference", "event_date_time" => "2027-06-15T10:00:00", "ticket_price" => 500, "available_seats" => 100, "event" => {"event_code" => "EVT101", "name" => "Tech Summit 2027", "category" => "conference", "venue" => "Ahmedabad", "event_date_time" => "2027-06-15T10:00:00", "ticket_price" => 500, "available_seats" => 100}}
+  [1m[36mUser Load (0.6ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 27 LIMIT 1 /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+Filter chain halted as :require_admin! rendered or redirected
+Completed 403 Forbidden in 4ms (ActiveRecord: 0.6ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+Started POST "/api/events" for ::1 at 2026-12-13 15:21:25 +0530
+Processing by Api::EventsController#create as JSON
+  Parameters: {"event_code" => "EVT101", "name" => "Tech Summit 2027", "venue" => "Ahmedabad", "category" => "conference", "event_date_time" => "2027-06-15T10:00:00", "ticket_price" => 500, "available_seats" => 100, "event" => {"event_code" => "EVT101", "name" => "Tech Summit 2027", "category" => "conference", "venue" => "Ahmedabad", "event_date_time" => "2027-06-15T10:00:00", "ticket_price" => 500, "available_seats" => 100}}
+  [1m[36mUser Load (107.7ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 27 LIMIT 1 /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+[31mUnpermitted parameter: :event. Context: { controller: Api::EventsController, action: create, request: #<ActionDispatch::Request:0x00000278d2fb6a60>, params: {"event_code" => "EVT101", "name" => "Tech Summit 2027", "venue" => "Ahmedabad", "category" => "conference", "event_date_time" => "2027-06-15T10:00:00", "ticket_price" => 500, "available_seats" => 100, "controller" => "api/events", "action" => "create", "event" => {"event_code" => "EVT101", "name" => "Tech Summit 2027", "category" => "conference", "venue" => "Ahmedabad", "event_date_time" => "2027-06-15T10:00:00", "ticket_price" => 500, "available_seats" => 100}} }[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mBEGIN /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/api/events_controller.rb:22:in 'Api::EventsController#create'
+  [1m[36mEvent Exists? (5.3ms)[0m  [1m[34mSELECT 1 AS one FROM "events" WHERE "events"."event_code" = 'EVT101' LIMIT 1 /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/api/events_controller.rb:22:in 'Api::EventsController#create'
+  [1m[36mEvent Create (1.2ms)[0m  [1m[32mINSERT INTO "events" ("event_code", "created_at", "updated_at", "name", "category", "venue", "event_date_time", "ticket_price", "available_seats") VALUES ('EVT101', '2026-12-13 09:51:26.040040', '2026-12-13 09:51:26.040040', 'Tech Summit 2027', 'conference', 'Ahmedabad', '2027-06-15 10:00:00', 500.0, 100) RETURNING "id" /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/api/events_controller.rb:22:in 'Api::EventsController#create'
+  [1m[36mTRANSACTION (2.0ms)[0m  [1m[35mCOMMIT /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/api/events_controller.rb:22:in 'Api::EventsController#create'
+Completed 201 Created in 164ms (Views: 0.7ms | ActiveRecord: 139.8ms (3 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/events" for ::1 at 2026-12-13 15:21:43 +0530
+Processing by Api::EventsController#create as JSON
+  Parameters: {"event_code" => "EVT102", "name" => "Summer Music Festival", "venue" => "Mumbai", "category" => "concert", "event_date_time" => "2027-07-20T18:00:00", "ticket_price" => 1200, "available_seats" => 200, "event" => {"event_code" => "EVT102", "name" => "Summer Music Festival", "category" => "concert", "venue" => "Mumbai", "event_date_time" => "2027-07-20T18:00:00", "ticket_price" => 1200, "available_seats" => 200}}
+  [1m[36mUser Load (0.9ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 27 LIMIT 1 /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+[31mUnpermitted parameter: :event. Context: { controller: Api::EventsController, action: create, request: #<ActionDispatch::Request:0x00000278d2a3d840>, params: {"event_code" => "EVT102", "name" => "Summer Music Festival", "venue" => "Mumbai", "category" => "concert", "event_date_time" => "2027-07-20T18:00:00", "ticket_price" => 1200, "available_seats" => 200, "controller" => "api/events", "action" => "create", "event" => {"event_code" => "EVT102", "name" => "Summer Music Festival", "category" => "concert", "venue" => "Mumbai", "event_date_time" => "2027-07-20T18:00:00", "ticket_price" => 1200, "available_seats" => 200}} }[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mBEGIN /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/api/events_controller.rb:22:in 'Api::EventsController#create'
+  [1m[36mEvent Exists? (4.0ms)[0m  [1m[34mSELECT 1 AS one FROM "events" WHERE "events"."event_code" = 'EVT102' LIMIT 1 /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/api/events_controller.rb:22:in 'Api::EventsController#create'
+  [1m[36mEvent Create (0.5ms)[0m  [1m[32mINSERT INTO "events" ("event_code", "created_at", "updated_at", "name", "category", "venue", "event_date_time", "ticket_price", "available_seats") VALUES ('EVT102', '2026-12-13 09:51:43.235920', '2026-12-13 09:51:43.235920', 'Summer Music Festival', 'concert', 'Mumbai', '2027-07-20 18:00:00', 1200.0, 200) RETURNING "id" /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/api/events_controller.rb:22:in 'Api::EventsController#create'
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mCOMMIT /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/api/events_controller.rb:22:in 'Api::EventsController#create'
+Completed 201 Created in 22ms (Views: 0.4ms | ActiveRecord: 6.3ms (3 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/events" for ::1 at 2026-12-13 15:21:51 +0530
+Processing by Api::EventsController#create as JSON
+  Parameters: {"event_code" => "EVT103", "name" => "Cricket Championship", "venue" => "Ahmedabad", "category" => "sports", "event_date_time" => "2027-08-10T15:00:00", "ticket_price" => 800, "available_seats" => 150, "event" => {"event_code" => "EVT103", "name" => "Cricket Championship", "category" => "sports", "venue" => "Ahmedabad", "event_date_time" => "2027-08-10T15:00:00", "ticket_price" => 800, "available_seats" => 150}}
+  [1m[36mUser Load (0.8ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 27 LIMIT 1 /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+[31mUnpermitted parameter: :event. Context: { controller: Api::EventsController, action: create, request: #<ActionDispatch::Request:0x00000278d0886a58>, params: {"event_code" => "EVT103", "name" => "Cricket Championship", "venue" => "Ahmedabad", "category" => "sports", "event_date_time" => "2027-08-10T15:00:00", "ticket_price" => 800, "available_seats" => 150, "controller" => "api/events", "action" => "create", "event" => {"event_code" => "EVT103", "name" => "Cricket Championship", "category" => "sports", "venue" => "Ahmedabad", "event_date_time" => "2027-08-10T15:00:00", "ticket_price" => 800, "available_seats" => 150}} }[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mBEGIN /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/api/events_controller.rb:22:in 'Api::EventsController#create'
+  [1m[36mEvent Exists? (5.9ms)[0m  [1m[34mSELECT 1 AS one FROM "events" WHERE "events"."event_code" = 'EVT103' LIMIT 1 /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/api/events_controller.rb:22:in 'Api::EventsController#create'
+  [1m[36mEvent Create (0.6ms)[0m  [1m[32mINSERT INTO "events" ("event_code", "created_at", "updated_at", "name", "category", "venue", "event_date_time", "ticket_price", "available_seats") VALUES ('EVT103', '2026-12-13 09:51:51.829697', '2026-12-13 09:51:51.829697', 'Cricket Championship', 'sports', 'Ahmedabad', '2027-08-10 15:00:00', 800.0, 150) RETURNING "id" /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/api/events_controller.rb:22:in 'Api::EventsController#create'
+  [1m[36mTRANSACTION (18.4ms)[0m  [1m[35mCOMMIT /*action='create',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/api/events_controller.rb:22:in 'Api::EventsController#create'
+Completed 201 Created in 44ms (Views: 0.4ms | ActiveRecord: 26.1ms (3 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/bookings" for ::1 at 2026-12-13 15:22:41 +0530
+Processing by Api::BookingsController#create as JSON
+  Parameters: {"event_id" => 1, "quantity" => 2, "booking" => {"event_id" => 1, "quantity" => 2}}
+  [1m[36mUser Load (0.6ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 27 LIMIT 1 /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mBEGIN /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:8:in 'block in Api::BookingsController#create'
+  [1m[36mEvent Load (6.0ms)[0m  [1m[37mSELECT "events".* FROM "events" WHERE "events"."id" = 1 LIMIT 1 FOR UPDATE /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:8:in 'block in Api::BookingsController#create'
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[31mROLLBACK /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:7:in 'Api::BookingsController#create'
+Completed 404 Not Found in 29ms (ActiveRecord: 16.9ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+ActiveRecord::RecordNotFound (Couldn't find Event with 'id'=1):
+  
+app/controllers/api/bookings_controller.rb:8:in 'block in Api::BookingsController#create'
+app/controllers/api/bookings_controller.rb:7:in 'Api::BookingsController#create'
+Started POST "/api/bookings" for ::1 at 2026-12-13 15:23:37 +0530
+Processing by Api::BookingsController#create as JSON
+  Parameters: {"event_id" => 37, "quantity" => 2, "booking" => {"event_id" => 37, "quantity" => 2}}
+  [1m[36mUser Load (0.9ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 27 LIMIT 1 /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mBEGIN /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:8:in 'block in Api::BookingsController#create'
+  [1m[36mEvent Load (7.1ms)[0m  [1m[37mSELECT "events".* FROM "events" WHERE "events"."id" = 37 LIMIT 1 FOR UPDATE /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:8:in 'block in Api::BookingsController#create'
+  [1m[36mBooking Create (3.2ms)[0m  [1m[32mINSERT INTO "bookings" ("user_id", "event_id", "quantity", "total_price", "created_at", "updated_at", "status") VALUES (27, 37, 2, 1000.0, '2026-12-13 09:53:37.320928', '2026-12-13 09:53:37.320928', 'confirmed') RETURNING "id" /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:17:in 'block in Api::BookingsController#create'
+  [1m[36mEvent Update All (1.2ms)[0m  [1m[33mUPDATE "events" SET "available_seats" = COALESCE("events"."available_seats", 0) - 2 WHERE "events"."id" = 37 /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:18:in 'block in Api::BookingsController#create'
+  [1m[36mTRANSACTION (0.7ms)[0m  [1m[35mCOMMIT /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:7:in 'Api::BookingsController#create'
+Completed 201 Created in 290ms (Views: 0.5ms | ActiveRecord: 14.5ms (4 queries, 0 cached) | GC: 0.2ms)
+
+
+Started POST "/api/bookings" for ::1 at 2026-12-13 15:23:49 +0530
+Processing by Api::BookingsController#create as JSON
+  Parameters: {"event_id" => 38, "quantity" => 2, "booking" => {"event_id" => 38, "quantity" => 2}}
+  [1m[36mUser Load (0.8ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 27 LIMIT 1 /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:8:in 'block in Api::BookingsController#create'
+  [1m[36mEvent Load (4.3ms)[0m  [1m[37mSELECT "events".* FROM "events" WHERE "events"."id" = 38 LIMIT 1 FOR UPDATE /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:8:in 'block in Api::BookingsController#create'
+  [1m[36mBooking Create (0.8ms)[0m  [1m[32mINSERT INTO "bookings" ("user_id", "event_id", "quantity", "total_price", "created_at", "updated_at", "status") VALUES (27, 38, 2, 2400.0, '2026-12-13 09:53:49.387285', '2026-12-13 09:53:49.387285', 'confirmed') RETURNING "id" /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:17:in 'block in Api::BookingsController#create'
+  [1m[36mEvent Update All (0.5ms)[0m  [1m[33mUPDATE "events" SET "available_seats" = COALESCE("events"."available_seats", 0) - 2 WHERE "events"."id" = 38 /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:18:in 'block in Api::BookingsController#create'
+  [1m[36mTRANSACTION (18.1ms)[0m  [1m[35mCOMMIT /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:7:in 'Api::BookingsController#create'
+Completed 201 Created in 43ms (Views: 0.4ms | ActiveRecord: 24.6ms (4 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/bookings" for ::1 at 2026-12-13 15:23:55 +0530
+Processing by Api::BookingsController#create as JSON
+  Parameters: {"event_id" => 39, "quantity" => 2, "booking" => {"event_id" => 39, "quantity" => 2}}
+  [1m[36mUser Load (0.6ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 27 LIMIT 1 /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mBEGIN /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:8:in 'block in Api::BookingsController#create'
+  [1m[36mEvent Load (4.8ms)[0m  [1m[37mSELECT "events".* FROM "events" WHERE "events"."id" = 39 LIMIT 1 FOR UPDATE /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:8:in 'block in Api::BookingsController#create'
+  [1m[36mBooking Create (0.6ms)[0m  [1m[32mINSERT INTO "bookings" ("user_id", "event_id", "quantity", "total_price", "created_at", "updated_at", "status") VALUES (27, 39, 2, 1600.0, '2026-12-13 09:53:55.312093', '2026-12-13 09:53:55.312093', 'confirmed') RETURNING "id" /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:17:in 'block in Api::BookingsController#create'
+  [1m[36mEvent Update All (0.4ms)[0m  [1m[33mUPDATE "events" SET "available_seats" = COALESCE("events"."available_seats", 0) - 2 WHERE "events"."id" = 39 /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:18:in 'block in Api::BookingsController#create'
+  [1m[36mTRANSACTION (18.8ms)[0m  [1m[35mCOMMIT /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:7:in 'Api::BookingsController#create'
+Completed 201 Created in 49ms (Views: 0.6ms | ActiveRecord: 25.4ms (4 queries, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/bookings" for ::1 at 2026-12-13 15:24:10 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/api/bookings"):
+  
+Started GET "/api/events" for ::1 at 2026-12-13 15:24:28 +0530
+Processing by Api::EventsController#index as JSON
+  Parameters: {"event_id" => 39, "quantity" => 2, "event" => {}}
+  [1m[36mUser Load (0.7ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 27 LIMIT 1 /*action='index',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+  [1m[36mEvent Load (1.0ms)[0m  [1m[34mSELECT "events".* FROM "events" WHERE (event_date_time > '2026-12-13 09:54:28.381589') ORDER BY "events"."event_date_time" ASC /*action='index',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/api/events_controller.rb:11:in 'Api::EventsController#index'
+Completed 200 OK in 8ms (Views: 3.4ms | ActiveRecord: 1.7ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+  [1m[35m (0.3ms)[0m  [1m[34mSELECT pg_try_advisory_lock(3491872730706901485) /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (3.9ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (3.3ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Update (2.8ms)[0m  [1m[33mUPDATE "ar_internal_metadata" SET "value" = 'development', "updated_at" = '2026-12-13 10:28:47.386162' WHERE "ar_internal_metadata"."key" = 'environment' /*application='Backend'*/[0m
+  [1m[35m (0.5ms)[0m  [1m[34mSELECT pg_advisory_unlock(3491872730706901485) /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.4ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[35mSQL (0.3ms)[0m  [1m[35mSET search_path TO public /*application='Backend'*/[0m
+  [1m[35mSQL (0.3ms)[0m  [1m[35mSET search_path TO "$user", public /*application='Backend'*/[0m
+  [1m[35mSQL (0.3ms)[0m  [1m[35mSET search_path TO public /*application='Backend'*/[0m
+  [1m[35mSQL (0.2ms)[0m  [1m[35mSET search_path TO "$user", public /*application='Backend'*/[0m
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+  [1m[36mActiveRecord::SchemaMigration Load (2.3ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (2.1ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.2ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.5ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.3ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.3ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[35mSQL (0.3ms)[0m  [1m[35mSET search_path TO public /*application='Backend'*/[0m
+  [1m[35m (267.4ms)[0m  [1m[35mDROP DATABASE IF EXISTS "event_booking" /*application='Backend'*/[0m
+  [1m[35m (519.5ms)[0m  [1m[35mCREATE DATABASE "event_booking" ENCODING = 'unicode' /*application='Backend'*/[0m
+  [1m[35mSQL (265.4ms)[0m  [1m[35mCREATE EXTENSION IF NOT EXISTS "plpgsql" SCHEMA pg_catalog /*application='Backend'*/[0m
+  [1m[35m (0.3ms)[0m  [1m[35mDROP TABLE IF EXISTS "bookings" CASCADE /*application='Backend'*/[0m
+  [1m[35m (77.0ms)[0m  [1m[35mCREATE TABLE "bookings" ("id" bigserial primary key, "user_id" bigint NOT NULL, "event_id" bigint NOT NULL, "quantity" integer NOT NULL, "total_price" decimal(10,2) NOT NULL, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL, "status" character varying DEFAULT 'confirmed' NOT NULL) /*application='Backend'*/[0m
+  [1m[35m (2.4ms)[0m  [1m[35mCREATE INDEX "index_bookings_on_event_id" ON "bookings" ("event_id") /*application='Backend'*/[0m
+  [1m[35m (2.1ms)[0m  [1m[35mCREATE INDEX "index_bookings_on_user_id" ON "bookings" ("user_id") /*application='Backend'*/[0m
+  [1m[35m (0.4ms)[0m  [1m[35mDROP TABLE IF EXISTS "events" CASCADE /*application='Backend'*/[0m
+  [1m[35m (6.7ms)[0m  [1m[35mCREATE TABLE "events" ("id" bigserial primary key, "event_code" character varying, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL, "name" character varying, "category" character varying, "venue" character varying, "event_date_time" timestamp(6), "ticket_price" decimal(10,2), "available_seats" integer) /*application='Backend'*/[0m
+  [1m[35m (0.4ms)[0m  [1m[35mDROP TABLE IF EXISTS "users" CASCADE /*application='Backend'*/[0m
+  [1m[35m (5.5ms)[0m  [1m[35mCREATE TABLE "users" ("id" bigserial primary key, "email_address" character varying NOT NULL, "password_digest" character varying NOT NULL, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL, "role" character varying DEFAULT 'user' NOT NULL) /*application='Backend'*/[0m
+  [1m[35m (2.2ms)[0m  [1m[35mCREATE UNIQUE INDEX "index_users_on_email_address" ON "users" ("email_address") /*application='Backend'*/[0m
+  [1m[35m (8.3ms)[0m  [1m[35mALTER TABLE "bookings" ADD CONSTRAINT "fk_rails_ed4eb3baca"
+FOREIGN KEY ("event_id")
+  REFERENCES "events" ("id")
+ /*application='Backend'*/[0m
+  [1m[35m (4.2ms)[0m  [1m[35mALTER TABLE "bookings" ADD CONSTRAINT "fk_rails_ef0571f117"
+FOREIGN KEY ("user_id")
+  REFERENCES "users" ("id")
+ /*application='Backend'*/[0m
+  [1m[35m (6.3ms)[0m  [1m[35mCREATE TABLE "schema_migrations" ("version" character varying NOT NULL PRIMARY KEY) /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (1.7ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[35m (1.1ms)[0m  [1m[32mINSERT INTO "schema_migrations" (version) VALUES (20261212000600) /*application='Backend'*/[0m
+  [1m[35m (0.7ms)[0m  [1m[32mINSERT INTO "schema_migrations" (version) VALUES
+(20261212000500),
+(20261212000400),
+(20261212000300),
+(20261212000200),
+(20261212000100),
+(20261212000000); /*application='Backend'*/[0m
+  [1m[35m (4.7ms)[0m  [1m[35mCREATE TABLE "ar_internal_metadata" ("key" character varying NOT NULL PRIMARY KEY, "value" character varying, "created_at" timestamp(6) NOT NULL, "updated_at" timestamp(6) NOT NULL) /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (2.3ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Create (1.3ms)[0m  [1m[32mINSERT INTO "ar_internal_metadata" ("key", "value", "created_at", "updated_at") VALUES ('environment', 'development', '2026-12-13 10:29:06.804136', '2026-12-13 10:29:06.804141') RETURNING "key" /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.4ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Update (0.9ms)[0m  [1m[33mUPDATE "ar_internal_metadata" SET "value" = 'test', "updated_at" = '2026-12-13 10:29:06.811906' WHERE "ar_internal_metadata"."key" = 'environment' /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (0.4ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'schema_sha1' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Create (0.6ms)[0m  [1m[32mINSERT INTO "ar_internal_metadata" ("key", "value", "created_at", "updated_at") VALUES ('schema_sha1', 'a07f563f92f8dab02c011272236f4e75c5d5f1ce', '2026-12-13 10:29:06.816945', '2026-12-13 10:29:06.816947') RETURNING "key" /*application='Backend'*/[0m
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+Started POST "/api/auth/register" for ::1 at 2026-12-13 16:01:57 +0530
+  [1m[36mActiveRecord::SchemaMigration Load (5.3ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+Processing by Api::AuthController#register as JSON
+  Parameters: {"email_address" => "[FILTERED]", "password" => "[FILTERED]", "auth" => {"email_address" => "[FILTERED]", "password" => "[FILTERED]"}}
+[31mUnpermitted parameter: :auth. Context: { controller: Api::AuthController, action: register, request: #<ActionDispatch::Request:0x00000223fe2f7f00>, params: {"email_address" => "[FILTERED]", "password" => "[FILTERED]", "controller" => "api/auth", "action" => "register", "auth" => {"email_address" => "[FILTERED]", "password" => "[FILTERED]"}} }[0m
+  [1m[36mTRANSACTION (0.7ms)[0m  [1m[35mBEGIN /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mUser Exists? (34.0ms)[0m  [1m[34mSELECT 1 AS one FROM "users" WHERE "users"."email_address" = 'user1@example.com' LIMIT 1 /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mUser Create (1.4ms)[0m  [1m[32mINSERT INTO "users" ("email_address", "password_digest", "created_at", "updated_at", "role") VALUES ('user1@example.com', '$2a$12$7wvWOR5IKkmdCbVFPLFC/OBHnvCsG6DGnab9rUTxnfBREsXYmhfze', '2026-12-13 10:31:59.182098', '2026-12-13 10:31:59.182098', 'user') RETURNING "id" /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mTRANSACTION (3.6ms)[0m  [1m[35mCOMMIT /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+Completed 201 Created in 899ms (Views: 0.4ms | ActiveRecord: 99.6ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/auth/register" for ::1 at 2026-12-13 16:02:47 +0530
+Processing by Api::AuthController#register as JSON
+  Parameters: {"email_address" => "[FILTERED]", "password" => "[FILTERED]", "auth" => {"email_address" => "[FILTERED]", "password" => "[FILTERED]"}}
+[31mUnpermitted parameter: :auth. Context: { controller: Api::AuthController, action: register, request: #<ActionDispatch::Request:0x00000223fc4a7fa0>, params: {"email_address" => "[FILTERED]", "password" => "[FILTERED]", "controller" => "api/auth", "action" => "register", "auth" => {"email_address" => "[FILTERED]", "password" => "[FILTERED]"}} }[0m
+  [1m[36mTRANSACTION (0.8ms)[0m  [1m[35mBEGIN /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mUser Exists? (7.4ms)[0m  [1m[34mSELECT 1 AS one FROM "users" WHERE "users"."email_address" = 'user2@example.com' LIMIT 1 /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mUser Create (0.9ms)[0m  [1m[32mINSERT INTO "users" ("email_address", "password_digest", "created_at", "updated_at", "role") VALUES ('user2@example.com', '$2a$12$HG.h1e9AmEObOskyvb39X.hM5Mr7mo2uUl4c/fZprVmKV7U6BIoge', '2026-12-13 10:32:48.188750', '2026-12-13 10:32:48.188750', 'user') RETURNING "id" /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+  [1m[36mTRANSACTION (19.2ms)[0m  [1m[35mCOMMIT /*action='register',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:8:in 'Api::AuthController#register'
+Completed 201 Created in 585ms (Views: 0.3ms | ActiveRecord: 28.2ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/auth/login" for ::1 at 2026-12-13 16:03:24 +0530
+Processing by Api::AuthController#login as JSON
+  Parameters: {"email_address" => "[FILTERED]", "password" => "[FILTERED]", "auth" => {"email_address" => "[FILTERED]", "password" => "[FILTERED]"}}
+  [1m[36mUser Load (1.4ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."email_address" = 'user2@example.com' LIMIT 1 /*action='login',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:16:in 'Api::AuthController#login'
+Completed 200 OK in 528ms (Views: 0.3ms | ActiveRecord: 1.4ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started POST "/api/auth/login" for ::1 at 2026-12-13 16:03:31 +0530
+Processing by Api::AuthController#login as JSON
+  Parameters: {"email_address" => "[FILTERED]", "password" => "[FILTERED]", "auth" => {"email_address" => "[FILTERED]", "password" => "[FILTERED]"}}
+  [1m[36mUser Load (1.1ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."email_address" = 'user1@example.com' LIMIT 1 /*action='login',application='Backend',controller='auth'*/[0m
+  ↳ app/controllers/api/auth_controller.rb:16:in 'Api::AuthController#login'
+Completed 401 Unauthorized in 514ms (Views: 0.3ms | ActiveRecord: 1.1ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started GET "/api/auth/login/api/events/search?name=Music" for ::1 at 2026-12-13 16:04:18 +0530
+  
+ActionController::RoutingError (No route matches [GET] "/api/auth/login/api/events/search"):
+  
+Started GET "/api/events/search?name=Music" for ::1 at 2026-12-13 16:04:27 +0530
+Processing by Api::EventsController#search as JSON
+  Parameters: {"email_address" => "[FILTERED]", "password" => "[FILTERED]", "name" => "Music", "event" => {}}
+  [1m[36mUser Load (2.9ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 51 LIMIT 1 /*action='search',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+  [1m[36mEvent Load (3.7ms)[0m  [1m[34mSELECT "events".* FROM "events" WHERE (event_date_time > '2026-12-13 10:34:28.164000') AND (name ILIKE '%Music%') ORDER BY "events"."event_date_time" ASC /*action='search',application='Backend',controller='events'*/[0m
+  ↳ app/controllers/api/events_controller.rb:16:in 'Api::EventsController#search'
+Completed 200 OK in 20ms (Views: 5.9ms | ActiveRecord: 9.3ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+Started POST "//api/events/2/book" for ::1 at 2026-12-13 16:05:06 +0530
+Processing by Api::BookingsController#create as JSON
+  Parameters: {"email_address" => "[FILTERED]", "password" => "[FILTERED]", "id" => "2", "booking" => {}}
+  [1m[36mUser Load (0.9ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 51 LIMIT 1 /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+Completed 422 Unprocessable Content in 8ms (Views: 0.5ms | ActiveRecord: 3.4ms (1 query, 0 cached) | GC: 0.0ms)
+
+
+Started POST "//api/events/2/book" for ::1 at 2026-12-13 16:05:26 +0530
+Processing by Api::BookingsController#create as JSON
+  Parameters: {"email_address" => "[FILTERED]", "password" => "[FILTERED]", "tickets" => 1, "id" => "2", "booking" => {}}
+  [1m[36mUser Load (1.0ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 51 LIMIT 1 /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mBEGIN /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:15:in 'block in Api::BookingsController#create'
+  [1m[36mEvent Load (0.7ms)[0m  [1m[37mSELECT "events".* FROM "events" WHERE "events"."id" = 2 LIMIT 1 FOR UPDATE /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:15:in 'block in Api::BookingsController#create'
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[31mROLLBACK /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:14:in 'Api::BookingsController#create'
+Completed 404 Not Found in 21ms (ActiveRecord: 7.3ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+ActiveRecord::RecordNotFound (Couldn't find Event with 'id'="2"):
+  
+app/controllers/api/bookings_controller.rb:15:in 'block in Api::BookingsController#create'
+app/controllers/api/bookings_controller.rb:14:in 'Api::BookingsController#create'
+Started POST "//api/events/:id/book" for ::1 at 2026-12-13 16:05:33 +0530
+Processing by Api::BookingsController#create as JSON
+  Parameters: {"email_address" => "[FILTERED]", "password" => "[FILTERED]", "tickets" => 1, "id" => ":id", "booking" => {}}
+  [1m[36mUser Load (1.1ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 51 LIMIT 1 /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mBEGIN /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:15:in 'block in Api::BookingsController#create'
+  [1m[36mEvent Load (5.7ms)[0m  [1m[37mSELECT "events".* FROM "events" WHERE "events"."id" = NULL LIMIT 1 FOR UPDATE /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:15:in 'block in Api::BookingsController#create'
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[31mROLLBACK /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:14:in 'Api::BookingsController#create'
+Completed 404 Not Found in 19ms (ActiveRecord: 7.9ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+ActiveRecord::RecordNotFound (Couldn't find Event with 'id'=":id"):
+  
+app/controllers/api/bookings_controller.rb:15:in 'block in Api::BookingsController#create'
+app/controllers/api/bookings_controller.rb:14:in 'Api::BookingsController#create'
+Started POST "//api/events/37/book" for ::1 at 2026-12-13 16:05:50 +0530
+Processing by Api::BookingsController#create as JSON
+  Parameters: {"email_address" => "[FILTERED]", "password" => "[FILTERED]", "tickets" => 1, "id" => "37", "booking" => {}}
+  [1m[36mUser Load (1.1ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."id" = 51 LIMIT 1 /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/concerns/authenticatable.rb:13:in 'Authenticatable#authenticate_user!'
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mBEGIN /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:15:in 'block in Api::BookingsController#create'
+  [1m[36mEvent Load (6.0ms)[0m  [1m[37mSELECT "events".* FROM "events" WHERE "events"."id" = 37 LIMIT 1 FOR UPDATE /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:15:in 'block in Api::BookingsController#create'
+  [1m[36mTRANSACTION (0.7ms)[0m  [1m[31mROLLBACK /*action='create',application='Backend',controller='bookings'*/[0m
+  ↳ app/controllers/api/bookings_controller.rb:14:in 'Api::BookingsController#create'
+Completed 404 Not Found in 21ms (ActiveRecord: 8.2ms (2 queries, 0 cached) | GC: 0.0ms)
+
+
+  
+ActiveRecord::RecordNotFound (Couldn't find Event with 'id'="37"):
+  
+app/controllers/api/bookings_controller.rb:15:in 'block in Api::BookingsController#create'
+app/controllers/api/bookings_controller.rb:14:in 'Api::BookingsController#create'
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+  [1m[35m (0.1ms)[0m  [1m[34mSELECT pg_try_advisory_lock(3491872730706901485) /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (2.6ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (1.3ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Update (1.1ms)[0m  [1m[33mUPDATE "ar_internal_metadata" SET "value" = 'development', "updated_at" = '2026-12-13 10:54:50.309343' WHERE "ar_internal_metadata"."key" = 'environment' /*application='Backend'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[34mSELECT pg_advisory_unlock(3491872730706901485) /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.2ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO public /*application='Backend'*/[0m
+  [1m[35mSQL (0.3ms)[0m  [1m[35mSET search_path TO "$user", public /*application='Backend'*/[0m
+  [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO public /*application='Backend'*/[0m
+  [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO "$user", public /*application='Backend'*/[0m
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+  [1m[35m (0.1ms)[0m  [1m[34mSELECT pg_try_advisory_lock(3491872730706901485) /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (1.3ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (1.2ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+Migrating to AddUniqueIndexToEventsEventCode (20261212000700)
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN /*application='Backend'*/[0m
+  [1m[35m (30.1ms)[0m  [1m[35mCREATE UNIQUE INDEX "index_events_on_event_code" ON "events" ("event_code") /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Create (0.4ms)[0m  [1m[32mINSERT INTO "schema_migrations" ("version") VALUES ('20261212000700') RETURNING "version" /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (1.2ms)[0m  [1m[35mCOMMIT /*application='Backend'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[34mSELECT pg_advisory_unlock(3491872730706901485) /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.2ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO public /*application='Backend'*/[0m
+  [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO "$user", public /*application='Backend'*/[0m
+  [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO public /*application='Backend'*/[0m
+  [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO "$user", public /*application='Backend'*/[0m
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+  [1m[35m (0.1ms)[0m  [1m[34mSELECT pg_try_advisory_lock(3491872730706901485) /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (1.3ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[36mActiveRecord::InternalMetadata Load (1.3ms)[0m  [1m[34mSELECT * FROM "ar_internal_metadata" WHERE "ar_internal_metadata"."key" = 'environment' ORDER BY "ar_internal_metadata"."key" ASC LIMIT 1 /*application='Backend'*/[0m
+  [1m[35m (0.2ms)[0m  [1m[34mSELECT pg_advisory_unlock(3491872730706901485) /*application='Backend'*/[0m
+  [1m[36mActiveRecord::SchemaMigration Load (0.1ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO public /*application='Backend'*/[0m
+  [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO "$user", public /*application='Backend'*/[0m
+  [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO public /*application='Backend'*/[0m
+  [1m[35mSQL (0.1ms)[0m  [1m[35mSET search_path TO "$user", public /*application='Backend'*/[0m
+[dotenv] Set [36mPOSTGRES_PASSWORD[0m, [36mPOSTGRES_USER[0m
+[dotenv] Loaded [33m.env[0m
+Using vips to process variants requires the libvips library. Please install libvips using the instructions on the libvips website.
+  [1m[36mActiveRecord::SchemaMigration Load (1.4ms)[0m  [1m[34mSELECT "schema_migrations"."version" FROM "schema_migrations" ORDER BY "schema_migrations"."version" ASC /*application='Backend'*/[0m
+  [1m[36mUser Load (1.5ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."email_address" = 'admin@example.com' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='Backend'*/[0m
+  [1m[36mUser Exists? (0.5ms)[0m  [1m[34mSELECT 1 AS one FROM "users" WHERE "users"."email_address" = 'admin@example.com' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mUser Create (10.3ms)[0m  [1m[32mINSERT INTO "users" ("email_address", "password_digest", "created_at", "updated_at", "role") VALUES ('admin@example.com', '$2a$12$iuUBCG0RWA4ODruD3P67xeocMTZukG5E.MvhljUZZtTfPLwIuy3Eq', '2026-12-13 11:19:33.969950', '2026-12-13 11:19:33.969950', 'admin') RETURNING "id" /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (4.0ms)[0m  [1m[35mCOMMIT /*application='Backend'*/[0m
+  [1m[36mUser Load (0.2ms)[0m  [1m[34mSELECT "users".* FROM "users" WHERE "users"."email_address" = 'user@example.com' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.4ms)[0m  [1m[35mBEGIN /*application='Backend'*/[0m
+  [1m[36mUser Exists? (2.6ms)[0m  [1m[34mSELECT 1 AS one FROM "users" WHERE "users"."email_address" = 'user@example.com' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mUser Create (0.3ms)[0m  [1m[32mINSERT INTO "users" ("email_address", "password_digest", "created_at", "updated_at", "role") VALUES ('user@example.com', '$2a$12$xkBm1pp6lcru0PTjb/BK0.bjNzNN7jDThdpQQplPjtSSF1eAkIaZy', '2026-12-13 11:19:34.161571', '2026-12-13 11:19:34.161571', 'user') RETURNING "id" /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (1.2ms)[0m  [1m[35mCOMMIT /*application='Backend'*/[0m
+  [1m[36mEvent Load (1.3ms)[0m  [1m[34mSELECT "events".* FROM "events" WHERE "events"."event_code" = 'CON001' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='Backend'*/[0m
+  [1m[36mEvent Exists? (0.2ms)[0m  [1m[34mSELECT 1 AS one FROM "events" WHERE "events"."event_code" = 'CON001' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mEvent Create (5.1ms)[0m  [1m[32mINSERT INTO "events" ("event_code", "created_at", "updated_at", "name", "category", "venue", "event_date_time", "ticket_price", "available_seats") VALUES ('CON001', '2026-12-13 11:19:34.182165', '2026-12-13 11:19:34.182165', 'Summer Rock Festival', 'Concert', 'Riverside Arena', '2026-12-23 19:00:00', 85.0, 500) RETURNING "id" /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.6ms)[0m  [1m[35mCOMMIT /*application='Backend'*/[0m
+  [1m[36mEvent Load (0.3ms)[0m  [1m[34mSELECT "events".* FROM "events" WHERE "events"."event_code" = 'CON002' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='Backend'*/[0m
+  [1m[36mEvent Exists? (1.9ms)[0m  [1m[34mSELECT 1 AS one FROM "events" WHERE "events"."event_code" = 'CON002' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mEvent Create (0.2ms)[0m  [1m[32mINSERT INTO "events" ("event_code", "created_at", "updated_at", "name", "category", "venue", "event_date_time", "ticket_price", "available_seats") VALUES ('CON002', '2026-12-13 11:19:34.204812', '2026-12-13 11:19:34.204812', 'Jazz Under the Stars', 'Concert', 'Skyline Amphitheatre', '2027-01-06 19:00:00', 60.0, 250) RETURNING "id" /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mCOMMIT /*application='Backend'*/[0m
+  [1m[36mEvent Load (0.2ms)[0m  [1m[34mSELECT "events".* FROM "events" WHERE "events"."event_code" = 'CNF001' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='Backend'*/[0m
+  [1m[36mEvent Exists? (2.1ms)[0m  [1m[34mSELECT 1 AS one FROM "events" WHERE "events"."event_code" = 'CNF001' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mEvent Create (0.3ms)[0m  [1m[32mINSERT INTO "events" ("event_code", "created_at", "updated_at", "name", "category", "venue", "event_date_time", "ticket_price", "available_seats") VALUES ('CNF001', '2026-12-13 11:19:34.214336', '2026-12-13 11:19:34.214336', 'Tech Leaders Summit', 'Conference', 'City Convention Centre', '2026-12-28 19:00:00', 150.0, 300) RETURNING "id" /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mCOMMIT /*application='Backend'*/[0m
+  [1m[36mEvent Load (0.2ms)[0m  [1m[34mSELECT "events".* FROM "events" WHERE "events"."event_code" = 'CNF002' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='Backend'*/[0m
+  [1m[36mEvent Exists? (2.1ms)[0m  [1m[34mSELECT 1 AS one FROM "events" WHERE "events"."event_code" = 'CNF002' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mEvent Create (0.2ms)[0m  [1m[32mINSERT INTO "events" ("event_code", "created_at", "updated_at", "name", "category", "venue", "event_date_time", "ticket_price", "available_seats") VALUES ('CNF002', '2026-12-13 11:19:34.223574', '2026-12-13 11:19:34.223574', 'Developer Days', 'Conference', 'Innovation Hub', '2027-01-22 19:00:00', 120.0, 200) RETURNING "id" /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mCOMMIT /*application='Backend'*/[0m
+  [1m[36mEvent Load (0.2ms)[0m  [1m[34mSELECT "events".* FROM "events" WHERE "events"."event_code" = 'SPT001' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='Backend'*/[0m
+  [1m[36mEvent Exists? (2.0ms)[0m  [1m[34mSELECT 1 AS one FROM "events" WHERE "events"."event_code" = 'SPT001' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mEvent Create (0.2ms)[0m  [1m[32mINSERT INTO "events" ("event_code", "created_at", "updated_at", "name", "category", "venue", "event_date_time", "ticket_price", "available_seats") VALUES ('SPT001', '2026-12-13 11:19:34.232776', '2026-12-13 11:19:34.232776', 'City Derby Football Match', 'Sports', 'National Stadium', '2026-12-20 19:00:00', 45.0, 800) RETURNING "id" /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mCOMMIT /*application='Backend'*/[0m
+  [1m[36mEvent Load (0.1ms)[0m  [1m[34mSELECT "events".* FROM "events" WHERE "events"."event_code" = 'SPT002' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='Backend'*/[0m
+  [1m[36mEvent Exists? (2.3ms)[0m  [1m[34mSELECT 1 AS one FROM "events" WHERE "events"."event_code" = 'SPT002' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mEvent Create (0.2ms)[0m  [1m[32mINSERT INTO "events" ("event_code", "created_at", "updated_at", "name", "category", "venue", "event_date_time", "ticket_price", "available_seats") VALUES ('SPT002', '2026-12-13 11:19:34.243644', '2026-12-13 11:19:34.243644', 'Marathon Finish Line Pass', 'Sports', 'Harbour Park', '2027-01-15 19:00:00', 20.0, 400) RETURNING "id" /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='Backend'*/[0m
+  [1m[36mEvent Load (0.2ms)[0m  [1m[34mSELECT "events".* FROM "events" WHERE "events"."event_code" = 'THR001' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN /*application='Backend'*/[0m
+  [1m[36mEvent Exists? (3.8ms)[0m  [1m[34mSELECT 1 AS one FROM "events" WHERE "events"."event_code" = 'THR001' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mEvent Create (0.2ms)[0m  [1m[32mINSERT INTO "events" ("event_code", "created_at", "updated_at", "name", "category", "venue", "event_date_time", "ticket_price", "available_seats") VALUES ('THR001', '2026-12-13 11:19:34.257938', '2026-12-13 11:19:34.257938', 'Hamlet', 'Theatre', 'Royal Playhouse', '2026-12-25 19:00:00', 70.0, 180) RETURNING "id" /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='Backend'*/[0m
+  [1m[36mEvent Load (0.2ms)[0m  [1m[34mSELECT "events".* FROM "events" WHERE "events"."event_code" = 'THR002' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mBEGIN /*application='Backend'*/[0m
+  [1m[36mEvent Exists? (2.3ms)[0m  [1m[34mSELECT 1 AS one FROM "events" WHERE "events"."event_code" = 'THR002' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mEvent Create (0.2ms)[0m  [1m[32mINSERT INTO "events" ("event_code", "created_at", "updated_at", "name", "category", "venue", "event_date_time", "ticket_price", "available_seats") VALUES ('THR002', '2026-12-13 11:19:34.283714', '2026-12-13 11:19:34.283714', 'The Musical Evening', 'Theatre', 'Grand Opera House', '2027-01-10 19:00:00', 95.0, 220) RETURNING "id" /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.3ms)[0m  [1m[35mCOMMIT /*application='Backend'*/[0m
+  [1m[36mEvent Load (0.2ms)[0m  [1m[34mSELECT "events".* FROM "events" WHERE "events"."event_code" = 'CON003' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='Backend'*/[0m
+  [1m[36mEvent Exists? (2.1ms)[0m  [1m[34mSELECT 1 AS one FROM "events" WHERE "events"."event_code" = 'CON003' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mEvent Create (0.2ms)[0m  [1m[32mINSERT INTO "events" ("event_code", "created_at", "updated_at", "name", "category", "venue", "event_date_time", "ticket_price", "available_seats") VALUES ('CON003', '2026-12-13 11:19:34.292520', '2026-12-13 11:19:34.292520', 'Sold-Out Pop Night', 'Concert', 'Riverside Arena', '2027-01-02 19:00:00', 110.0, 0) RETURNING "id" /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mCOMMIT /*application='Backend'*/[0m
+  [1m[36mEvent Load (0.2ms)[0m  [1m[34mSELECT "events".* FROM "events" WHERE "events"."event_code" = 'CNF003' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.1ms)[0m  [1m[35mBEGIN /*application='Backend'*/[0m
+  [1m[36mEvent Exists? (2.1ms)[0m  [1m[34mSELECT 1 AS one FROM "events" WHERE "events"."event_code" = 'CNF003' LIMIT 1 /*application='Backend'*/[0m
+  [1m[36mEvent Create (0.2ms)[0m  [1m[32mINSERT INTO "events" ("event_code", "created_at", "updated_at", "name", "category", "venue", "event_date_time", "ticket_price", "available_seats") VALUES ('CNF003', '2026-12-13 11:19:34.300873', '2026-12-13 11:19:34.300873', 'Last Year''s Startup Meetup', 'Conference', 'Innovation Hub', '2026-11-13 19:00:00', 25.0, 40) RETURNING "id" /*application='Backend'*/[0m
+  [1m[36mTRANSACTION (0.2ms)[0m  [1m[35mCOMMIT /*application='Backend'*/[0m
