@@ -39,3 +39,17 @@ export function formatPrice(value) {
 export function hasEventStarted(value, now = new Date()) {
   return new Date(value) <= now
 }
+
+const BOOKED_FORMAT = new Intl.DateTimeFormat('en-GB', {
+  day: 'numeric',
+  month: 'short',
+  year: 'numeric',
+  hour: 'numeric',
+  minute: '2-digit',
+  hour12: true,
+})
+
+// e.g. "1 Nov 2026, 10:00 am"
+export function formatBookedAt(value) {
+  return BOOKED_FORMAT.format(new Date(value))
+}
