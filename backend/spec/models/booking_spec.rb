@@ -66,4 +66,26 @@ RSpec.describe Booking, type: :model do
       expect(booking.reload.total_price).to eq(76.50)
     end
   end
+
+  describe '#cancellable?' do
+    it 'is true for a confirmed booking on an event that has not started' do
+      booking = Booking.create!(user: user, event: event, quantity: 1)
+
+      expect(booking).to be_cancellable
+    end
+
+    it 'is false for a cancelled booking' do
+      booking = Booking.create!(user: user, event: event, quantity: 1)
+      booking.update!(status: 'cancelled')
+
+      expect(booking).not_to be_cancellable
+    end
+
+    it 'is false once the event has started' do
+      booking = Booking.create!(user: user, event: event, quantity: 1)
+      event.update_columns(event_date_time: 1.hour.ago)
+
+      expect(booking.reload).not_to be_cancellable
+    end
+  end
 end

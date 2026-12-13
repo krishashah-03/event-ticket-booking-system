@@ -99,6 +99,60 @@ RSpec.describe 'Bookings API', type: :request do
     end
   end
 
+  describe 'GET /api/bookings/me (details and ordering)' do
+    def second_event(code, date_time)
+      Event.create!(
+        event_code: code, name: "Event #{code}", category: 'Concert', venue: 'Arena',
+        event_date_time: date_time, ticket_price: 40, available_seats: 5
+      )
+    end
+
+    it 'includes the event name, venue, date and ticket price' do
+      Booking.create!(user: user, event: event, quantity: 1)
+
+      get '/api/bookings/me', headers: auth_headers_for(user)
+
+      booking_json = JSON.parse(response.body).first
+      expect(booking_json['event']).to include(
+        'name' => 'Tech Conference',
+        'venue' => 'City Hall'
+      )
+      expect(booking_json['event']['event_date_time'].to_time).to be_within(1.second).of(event.event_date_time)
+      expect(booking_json['event']['ticket_price'].to_d).to eq(25.50)
+    end
+
+    it 'returns the newest bookings first' do
+      older = Booking.create!(user: user, event: event, quantity: 1)
+      older.update_columns(created_at: 2.days.ago)
+      newer = Booking.create!(user: user, event: second_event('EVT102', 2.weeks.from_now), quantity: 1)
+
+      get '/api/bookings/me', headers: auth_headers_for(user)
+
+      expect(JSON.parse(response.body).map { |b| b['id'] }).to eq([newer.id, older.id])
+    end
+
+    it 'marks only confirmed bookings for events that have not started as cancellable' do
+      cancellable = Booking.create!(user: user, event: event, quantity: 1)
+      cancelled = Booking.create!(user: user, event: second_event('EVT102', 2.weeks.from_now), quantity: 1)
+      cancelled.update!(status: 'cancelled')
+      started = Booking.create!(user: user, event: second_event('EVT103', 3.weeks.from_now), quantity: 1)
+      started.event.update_columns(event_date_time: 1.hour.ago)
+
+      get '/api/bookings/me', headers: auth_headers_for(user)
+
+      flags = JSON.parse(response.body).to_h { |b| [b['id'], b['cancellable']] }
+      expect(flags).to eq(cancellable.id => true, cancelled.id => false, started.id => false)
+    end
+
+    it 'also includes the event details and cancellable flag when a booking is created' do
+      post "/api/events/#{event.id}/book", params: { tickets: 1 }, headers: auth_headers_for(user), as: :json
+
+      body = JSON.parse(response.body)
+      expect(body['event']['name']).to eq('Tech Conference')
+      expect(body['cancellable']).to be(true)
+    end
+  end
+
   describe 'POST /api/bookings/:id/cancel' do
     let(:other_user) { User.create!(email_address: 'other@example.com', password: 'password123') }
 
