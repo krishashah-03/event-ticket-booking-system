@@ -1,0 +1,44 @@
+import { formatEventDate, formatPrice } from '../../utils/format'
+import Badge from '../Badge'
+import BookingControls from './BookingControls'
+import CategoryBadge from './CategoryBadge'
+
+const FEW_LEFT_THRESHOLD = 10
+
+function SeatsLeft({ seats }) {
+  return <span>{seats === 1 ? '1 seat left' : `${seats} seats left`}</span>
+}
+
+export default function EventCard({ event, onBooked, onBookingFailed }) {
+  const soldOut = event.available_seats === 0
+  const fewLeft = !soldOut && event.available_seats <= FEW_LEFT_THRESHOLD
+
+  return (
+    <article className="flex flex-col rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200 transition hover:shadow-md">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <CategoryBadge category={event.category} />
+        {soldOut && (
+          <Badge tone="red">Sold out</Badge>
+        )}
+        {fewLeft && (
+          <Badge tone="amber">Few left</Badge>
+        )}
+      </div>
+
+      <h2 className="mt-3 text-lg font-semibold text-slate-900">{event.name}</h2>
+      <p className="mt-1 text-sm text-slate-600">{event.venue}</p>
+      <p className="mt-1 text-sm text-slate-600">{formatEventDate(event.event_date_time)}</p>
+
+      <div className="mt-4 flex items-end justify-between">
+        <p className="text-xl font-bold text-indigo-600">{formatPrice(event.ticket_price)}</p>
+        <p className="text-sm text-slate-500">
+          <SeatsLeft seats={event.available_seats} />
+        </p>
+      </div>
+
+      <div data-testid="book-slot" className="mt-4 border-t border-slate-100 pt-4">
+        <BookingControls event={event} onBooked={onBooked} onBookingFailed={onBookingFailed} />
+      </div>
+    </article>
+  )
+}

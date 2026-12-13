@@ -1,0 +1,90 @@
+require 'rails_helper'
+
+RSpec.describe 'Authentication API', type: :request do
+  let(:email) { 'user@example.com' }
+  let(:password) { 'password123' }
+
+  def json_body
+    JSON.parse(response.body)
+  end
+
+  describe 'POST /api/auth/register' do
+    it 'creates a user and returns an authentication token for valid details' do
+      expect {
+        post '/api/auth/register',
+             params: { email_address: email, password: password },
+             as: :json
+      }.to change(User, :count).by(1)
+
+      expect(response).to have_http_status(:created)
+      expect(json_body['token']).to be_present
+    end
+
+    it 'rejects an email that is already in use with an error response' do
+      User.create!(email_address: email, password: password)
+
+      expect {
+        post '/api/auth/register',
+             params: { email_address: email, password: 'another-password' },
+             as: :json
+      }.not_to change(User, :count)
+
+      expect(response).to have_http_status(:unprocessable_entity)
+      expect(json_body['errors']).to include(a_string_matching(/email.*already been taken/i))
+      expect(json_body).not_to have_key('token')
+    end
+  end
+
+  describe 'POST /api/auth/login' do
+    before { User.create!(email_address: email, password: password) }
+
+    it 'returns an authentication token for the correct email and password' do
+      post '/api/auth/login',
+           params: { email_address: email, password: password },
+           as: :json
+
+      expect(response).to have_http_status(:ok)
+      expect(json_body['token']).to be_present
+    end
+
+    it 'rejects incorrect credentials and returns no token' do
+      post '/api/auth/login',
+           params: { email_address: email, password: 'wrong-password' },
+           as: :json
+
+      expect(response).to have_http_status(:unauthorized)
+      expect(json_body['error']).to be_present
+      expect(json_body).not_to have_key('token')
+    end
+  end
+
+  describe 'protected endpoint (GET /api/events)' do
+    def login_token
+      User.create!(email_address: email, password: password)
+      post '/api/auth/login',
+           params: { email_address: email, password: password },
+           as: :json
+      json_body['token']
+    end
+
+    it 'accepts a request with a valid authentication token' do
+      token = login_token
+
+      get '/api/events', headers: { 'Authorization' => "Bearer #{token}" }
+
+      expect(response).to have_http_status(:ok)
+    end
+
+    it 'rejects a request without a token' do
+      get '/api/events'
+
+      expect(response).to have_http_status(:unauthorized)
+    end
+
+    it 'rejects a request with an invalid token' do
+      get '/api/events', headers: { 'Authorization' => 'Bearer not-a-valid-token' }
+
+      expect(response).to have_http_status(:unauthorized)
+    end
+  end
+end
