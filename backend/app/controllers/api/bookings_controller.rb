@@ -36,7 +36,7 @@ module Api
     end
 
     def me
-      render json: current_user.bookings.order(:created_at)
+      render json: current_user.bookings.includes(:event).order(created_at: :desc, id: :desc)
     end
 
     def cancel

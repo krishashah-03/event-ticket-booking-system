@@ -6,6 +6,17 @@ class Booking < ApplicationRecord
 
   validates :quantity, numericality: { only_integer: true, greater_than: 0 }
 
+  def cancellable?
+    status == "confirmed" && event.event_date_time > Time.current
+  end
+
+  def as_json(options = nil)
+    super.merge(
+      "event" => event.slice(:id, :name, :venue, :event_date_time, :ticket_price).as_json,
+      "cancellable" => cancellable?
+    )
+  end
+
   private
 
   def calculate_total_price

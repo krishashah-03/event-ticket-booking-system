@@ -8,11 +8,17 @@ Rails.application.routes.draw do
   namespace :api do
     post "auth/register", to: "auth#register"
     post "auth/login", to: "auth#login"
-    resources :bookings, only: :create do
-      member { patch :cancel }
+    get "auth/me", to: "auth#me"
+    resources :bookings, only: [] do
+      collection { get :me }
+      member { post :cancel }
     end
     resources :events, only: %i[index create update destroy] do
-      member { patch :add_seats }
+      collection { get :search }
+      member do
+        post "add-seats", action: :add_seats
+        post :book, to: "bookings#create"
+      end
     end
   end
 
