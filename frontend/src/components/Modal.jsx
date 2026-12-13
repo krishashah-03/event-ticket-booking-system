@@ -6,7 +6,9 @@ const FOCUSABLE =
 
 // Reusable accessible modal: closes on Escape / backdrop click (unless `dismissible` is false),
 // keeps keyboard focus inside while open, and returns focus to the opener when it closes.
-export default function Modal({ open, title, onClose, dismissible = true, children }) {
+const SIZES = { md: 'sm:max-w-md', lg: 'sm:max-w-2xl' }
+
+export default function Modal({ open, title, onClose, dismissible = true, size = 'md', children }) {
   const panelRef = useRef(null)
   const titleId = useId()
 
@@ -78,7 +80,7 @@ export default function Modal({ open, title, onClose, dismissible = true, childr
         aria-modal="true"
         aria-labelledby={titleId}
         tabIndex={-1}
-        className="max-h-[90vh] w-full overflow-y-auto rounded-t-2xl bg-white p-6 shadow-xl focus:outline-none sm:max-w-md sm:rounded-2xl"
+        className={`max-h-[90vh] w-full overflow-y-auto rounded-t-2xl bg-white p-6 shadow-xl focus:outline-none ${SIZES[size]} sm:rounded-2xl`}
       >
         <h2 id={titleId} className="text-lg font-semibold text-slate-900">
           {title}

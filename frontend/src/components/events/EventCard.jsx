@@ -1,4 +1,5 @@
 import { formatEventDate, formatPrice } from '../../utils/format'
+import Badge from '../Badge'
 import BookingControls from './BookingControls'
 import CategoryBadge from './CategoryBadge'
 
@@ -17,10 +18,10 @@ export default function EventCard({ event, onBooked, onBookingFailed }) {
       <div className="flex flex-wrap items-center justify-between gap-2">
         <CategoryBadge category={event.category} />
         {soldOut && (
-          <span className="rounded-full bg-red-100 px-2.5 py-0.5 text-xs font-medium text-red-700">Sold out</span>
+          <Badge tone="red">Sold out</Badge>
         )}
         {fewLeft && (
-          <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-medium text-amber-700">Few left</span>
+          <Badge tone="amber">Few left</Badge>
         )}
       </div>
 

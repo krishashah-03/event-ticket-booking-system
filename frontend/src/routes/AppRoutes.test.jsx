@@ -34,6 +34,18 @@ describe('AppRoutes', () => {
     vi.resetAllMocks()
   })
 
+  describe('unknown routes', () => {
+    it.each([
+      ['logged out', undefined],
+      ['a regular user', regularUser],
+    ])('shows a 404 page with a way back to Events for %s', async (_label, user) => {
+      renderAt('/no/such/page', user)
+
+      expect(await heading(/page not found/i)).toBeInTheDocument()
+      expect(screen.getByRole('link', { name: 'Back to Events' })).toHaveAttribute('href', '/events')
+    })
+  })
+
   describe('when logged out', () => {
     it.each(['/events', '/bookings', '/admin'])('redirects %s to the login page', async (path) => {
       renderAt(path)

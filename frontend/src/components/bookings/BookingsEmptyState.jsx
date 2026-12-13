@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { buttonClasses } from '../../utils/styles'
 
 export default function BookingsEmptyState({ tab }) {
   const title = { active: 'No active bookings', cancelled: 'No cancelled bookings' }[tab] ?? 'No bookings yet'
@@ -14,7 +15,7 @@ export default function BookingsEmptyState({ tab }) {
       <p className="mt-1 text-sm text-slate-600">{text}</p>
       <Link
         to="/events"
-        className="mt-5 inline-block rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2"
+        className={buttonClasses('primary', { className: 'mt-5' })}
       >
         Browse events
       </Link>

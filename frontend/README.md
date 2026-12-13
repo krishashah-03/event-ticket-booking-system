@@ -1,19 +1,22 @@
-# React + Vite
+# EventHub frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+React 19 + Vite + Tailwind CSS client for the Event Booking System API (the Rails app in `../backend`).
 
-Currently, two official plugins are available:
+## Scripts
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+npm install
+npm run dev     # http://localhost:5173
+npm test        # Vitest (watch mode); use `npx vitest run` for a single run
+npm run lint    # oxlint
+npm run build
+```
 
-## React Compiler
+The API address comes from `VITE_API_URL` and defaults to `http://localhost:3000`.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Structure
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- `src/api`: axios client and one module per resource
+- `src/components`: shared UI (`Modal`, `Badge`, `FormField`, ...) plus `events/`, `bookings/` and `admin/` pieces
+- `src/pages`: one component per route
+- `src/utils/styles.js`: shared button and input classes

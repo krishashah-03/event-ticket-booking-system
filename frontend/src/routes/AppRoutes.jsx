@@ -5,6 +5,7 @@ import AdminPage from '../pages/AdminPage'
 import BookingsPage from '../pages/BookingsPage'
 import EventsPage from '../pages/EventsPage'
 import LoginPage from '../pages/LoginPage'
+import NotFoundPage from '../pages/NotFoundPage'
 import RegisterPage from '../pages/RegisterPage'
 import GuestRoute from './GuestRoute'
 import ProtectedRoute from './ProtectedRoute'
@@ -35,7 +36,7 @@ export default function AppRoutes() {
         <Route path="/admin" element={<AdminPage />} />
       </Route>
 
-      <Route path="*" element={<RootRedirect />} />
+      <Route path="*" element={<NotFoundPage />} />
     </Routes>
   )
 }

@@ -6,6 +6,7 @@ import { hasEventStarted } from '../../utils/format'
 import BookingModal from './BookingModal'
 import BookingSuccessToast from './BookingSuccessToast'
 import QuantityPicker from './QuantityPicker'
+import { buttonClasses } from '../../utils/styles'
 
 const noop = () => {}
 
@@ -50,7 +51,7 @@ export default function BookingControls({ event, onBooked = noop, onBookingFaile
           disabled={Boolean(disabledReason)}
           title={disabledReason ?? undefined}
           onClick={() => setModalOpen(true)}
-          className="w-full rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white shadow-sm hover:bg-indigo-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-slate-600"
+          className={buttonClasses('primary', { block: true })}
         >
           {disabledReason ?? 'Book'}
         </button>

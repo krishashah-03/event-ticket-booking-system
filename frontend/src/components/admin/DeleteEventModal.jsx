@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import Modal from '../Modal'
+import { buttonClasses } from '../../utils/styles'
 
 function Body({ event, onConfirm, onClose, loading, setLoading }) {
   const confirm = async () => {
@@ -21,7 +22,7 @@ function Body({ event, onConfirm, onClose, loading, setLoading }) {
           type="button"
           onClick={onClose}
           disabled={loading}
-          className="rounded-lg border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 disabled:opacity-50"
+          className={buttonClasses('secondary')}
         >
           Keep event
         </button>
@@ -30,7 +31,7 @@ function Body({ event, onConfirm, onClose, loading, setLoading }) {
           onClick={confirm}
           disabled={loading}
           aria-busy={loading}
-          className="rounded-lg bg-red-600 px-4 py-2 text-sm font-medium text-white hover:bg-red-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-red-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60"
+          className={buttonClasses('danger')}
         >
           {loading ? 'Deleting…' : 'Delete event'}
         </button>

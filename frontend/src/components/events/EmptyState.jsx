@@ -1,3 +1,5 @@
+import { buttonClasses } from '../../utils/styles'
+
 export default function EmptyState({ filtered, onClear }) {
   return (
     <div className="rounded-2xl border border-dashed border-slate-300 bg-white px-6 py-16 text-center">
@@ -14,7 +16,7 @@ export default function EmptyState({ filtered, onClear }) {
         <button
           type="button"
           onClick={onClear}
-          className="mt-5 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2"
+          className={buttonClasses('primary', { className: 'mt-5' })}
         >
           Clear filters
         </button>

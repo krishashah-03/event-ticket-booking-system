@@ -11,6 +11,7 @@ import EventCardSkeleton from '../components/events/EventCardSkeleton'
 import PageShell from '../components/PageShell'
 import useMediaQuery from '../hooks/useMediaQuery'
 import { getErrorMessages } from '../utils/errors'
+import { INPUT_CLASSES, buttonClasses } from '../utils/styles'
 
 const byDate = (a, b) => new Date(a.event_date_time) - new Date(b.event_date_time)
 
@@ -131,13 +132,13 @@ export default function AdminPage() {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search by name or code"
-              className="block w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+              className={INPUT_CLASSES}
             />
           </div>
           <button
             type="button"
             onClick={() => setForm({ event: null })}
-            className="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2"
+            className={buttonClasses('primary')}
           >
             New Event
           </button>

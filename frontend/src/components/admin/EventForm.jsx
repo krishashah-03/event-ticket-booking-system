@@ -8,6 +8,7 @@ import {
   validateEventForm,
 } from '../../utils/eventForm'
 import FormField from '../FormField'
+import { INPUT_CLASSES, INPUT_ERROR_CLASSES, buttonClasses } from '../../utils/styles'
 
 // Reusable create/edit form. `onSubmit(payload)` returns a promise; a rejection is shown inside the form.
 export default function EventForm({ event, onSubmit, onCancel }) {
@@ -68,9 +69,7 @@ export default function EventForm({ event, onSubmit, onCancel }) {
             value={values.category}
             onChange={handleChange}
             aria-invalid={Boolean(errors.category)}
-            className={`mt-1 block w-full rounded-lg border bg-white px-3 py-2 text-slate-900 shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 ${
-              errors.category ? 'border-red-400' : 'border-slate-300'
-            }`}
+            className={`mt-1 ${INPUT_CLASSES} ${errors.category ? INPUT_ERROR_CLASSES : ''}`}
           >
             <option value="">Select a category</option>
             {CATEGORIES.map((category) => (
@@ -90,7 +89,7 @@ export default function EventForm({ event, onSubmit, onCancel }) {
         <button
           type="button"
           onClick={onCancel}
-          className="rounded-lg border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+          className={buttonClasses('secondary')}
         >
           Cancel
         </button>
@@ -98,7 +97,7 @@ export default function EventForm({ event, onSubmit, onCancel }) {
           type="submit"
           disabled={submitting}
           aria-busy={submitting}
-          className="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60"
+          className={buttonClasses('primary')}
         >
           {submitting ? 'Saving…' : editing ? 'Save changes' : 'Create event'}
         </button>

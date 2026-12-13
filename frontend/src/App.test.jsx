@@ -37,6 +37,19 @@ describe('App', () => {
     expect(screen.queryByRole('navigation', { name: /main/i })).not.toBeInTheDocument()
   })
 
+  it('shows a footer on every page', async () => {
+    renderApp('/events', { id: 1, email_address: 'user@example.com', role: 'user' })
+
+    expect(await screen.findByRole('contentinfo')).toHaveTextContent(/EventHub/)
+  })
+
+  it('sets the document title from the page heading', async () => {
+    renderApp('/events', { id: 1, email_address: 'user@example.com', role: 'user' })
+
+    await screen.findByRole('heading', { name: /^events$/i })
+    expect(document.title).toBe('Events · EventHub')
+  })
+
   it('shows the navbar for a regular user without the Admin link', async () => {
     renderApp('/events', { id: 1, email_address: 'user@example.com', role: 'user' })
 

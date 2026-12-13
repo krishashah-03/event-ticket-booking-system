@@ -1,4 +1,5 @@
 import Modal from '../Modal'
+import { buttonClasses } from '../../utils/styles'
 
 export default function CancelBookingModal({ booking, onConfirm, onClose }) {
   const tickets = booking?.quantity ?? 0
@@ -17,14 +18,14 @@ export default function CancelBookingModal({ booking, onConfirm, onClose }) {
             <button
               type="button"
               onClick={onClose}
-              className="rounded-lg border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+              className={buttonClasses('secondary')}
             >
               Keep booking
             </button>
             <button
               type="button"
               onClick={() => onConfirm(booking)}
-              className="rounded-lg bg-red-600 px-4 py-2 text-sm font-medium text-white hover:bg-red-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-red-500 focus-visible:ring-offset-2"
+              className={buttonClasses('danger')}
             >
               Cancel booking
             </button>

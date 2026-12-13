@@ -1,4 +1,4 @@
-const buttonClasses =
+const stepperClasses =
   'flex h-9 w-9 items-center justify-center rounded-lg border border-slate-300 text-lg text-slate-700 hover:bg-slate-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-transparent'
 
 export default function QuantityPicker({ value, max, onChange, disabled }) {
@@ -9,7 +9,7 @@ export default function QuantityPicker({ value, max, onChange, disabled }) {
         aria-label="Decrease tickets"
         disabled={disabled || value <= 1}
         onClick={() => onChange(value - 1)}
-        className={buttonClasses}
+        className={stepperClasses}
       >
         −
       </button>
@@ -21,7 +21,7 @@ export default function QuantityPicker({ value, max, onChange, disabled }) {
         aria-label="Increase tickets"
         disabled={disabled || value >= max}
         onClick={() => onChange(value + 1)}
-        className={buttonClasses}
+        className={stepperClasses}
       >
         +
       </button>

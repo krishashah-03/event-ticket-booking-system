@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { hasActiveFilters } from '../../utils/eventFilters'
+import { INPUT_CLASSES, buttonClasses } from '../../utils/styles'
 
 const CATEGORIES = [
   { value: 'concert', label: 'Concert' },
@@ -8,8 +9,7 @@ const CATEGORIES = [
   { value: 'theatre', label: 'Theatre' },
 ]
 
-const inputClasses =
-  'mt-1 block w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500'
+const inputClasses = `mt-1 ${INPUT_CLASSES}`
 
 function Field({ id, label, children }) {
   return (
@@ -42,7 +42,7 @@ export default function EventFilters({ filters, onChange, onClear }) {
           aria-expanded={open}
           aria-controls="event-filters-panel"
           onClick={() => setOpen((current) => !current)}
-          className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+          className={buttonClasses('secondary', { size: 'sm' })}
         >
           Filters
         </button>
@@ -85,7 +85,7 @@ export default function EventFilters({ filters, onChange, onClear }) {
           <button
             type="button"
             onClick={onClear}
-            className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+            className={buttonClasses('secondary', { size: 'sm', block: true })}
           >
             Clear filters
           </button>

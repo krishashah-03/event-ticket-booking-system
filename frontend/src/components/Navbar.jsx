@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
+import Badge from './Badge'
 import useAuth from '../context/useAuth'
+import { buttonClasses } from '../utils/styles'
 
 const linkClasses = ({ isActive }) =>
   `rounded-md px-3 py-2 text-sm font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 ${
@@ -10,13 +12,9 @@ const linkClasses = ({ isActive }) =>
 function RoleBadge({ role }) {
   const isAdmin = role === 'admin'
   return (
-    <span
-      className={`rounded-full px-2 py-0.5 text-xs font-medium capitalize ${
-        isAdmin ? 'bg-indigo-100 text-indigo-700' : 'bg-slate-100 text-slate-600'
-      }`}
-    >
+    <Badge tone={isAdmin ? 'indigo' : 'slate'} className="capitalize">
       {role}
-    </span>
+    </Badge>
   )
 }
 
@@ -58,7 +56,7 @@ export default function Navbar() {
           <button
             type="button"
             onClick={logout}
-            className="rounded-md border border-slate-300 px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+            className={buttonClasses('secondary', { size: 'sm' })}
           >
             Logout
           </button>
@@ -101,7 +99,7 @@ export default function Navbar() {
               closeMenu()
               logout()
             }}
-            className="mt-3 w-full rounded-md border border-slate-300 px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
+            className={buttonClasses('secondary', { size: 'sm', block: true, className: 'mt-3' })}
           >
             Logout
           </button>
