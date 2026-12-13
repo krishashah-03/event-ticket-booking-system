@@ -1,4 +1,6 @@
 class Event < ApplicationRecord
+  has_many :bookings, dependent: :restrict_with_error
+
   validates :event_code, presence: true, uniqueness: true
   validates :name, presence: true
   validates :category, presence: true

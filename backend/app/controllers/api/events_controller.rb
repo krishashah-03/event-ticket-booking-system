@@ -40,8 +40,11 @@ module Api
     end
 
     def destroy
-      @event.destroy
-      head :no_content
+      if @event.destroy
+        head :no_content
+      else
+        render json: { errors: ["Event cannot be deleted because it has bookings"] }, status: :unprocessable_content
+      end
     end
 
     private
